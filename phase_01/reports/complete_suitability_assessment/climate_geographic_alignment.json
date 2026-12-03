@@ -1,0 +1,23 @@
+{
+  "colombo_latitude": 6.93,
+  "colombo_longitude": 79.85,
+  "colombo_climate_rows": 7274,
+  "colombo_climate_start": "2007-01-01",
+  "colombo_climate_end": "2026-11-30",
+  "batticaloa_csv_found": "D:\\NASA_POWER\\phase_01\\data\\processed\\batticaloa_processed_20070101_20261101.csv",
+  "geographic_alignment": "Colombo price series paired with Colombo-coordinate NASA POWER data.",
+  "warning": "Do not pair Colombo prices with Batticaloa climate as if they were co-located. A Batticaloa climate series is appropriate for Batticaloa prices, or only under an explicitly justified regional research design.",
+  "batticaloa_rows": 7245,
+  "batticaloa_columns": [
+    "date",
+    "location",
+    "latitude",
+    "longitude",
+    "T2M",
+    "T2M_MAX",
+    "T2M_MIN",
+    "PRECTOTCORR",
+    "RH2M"
+  ],
+  "batticaloa_file": "batticaloa_processed_20070101_20261101.csv"
+}

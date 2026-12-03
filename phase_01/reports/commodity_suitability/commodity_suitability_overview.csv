@@ -1,0 +1,4 @@
+commodity,market_count,expected_months,raw_available_records,raw_missing_records,mean_raw_coverage_percentage,median_raw_coverage_percentage,markets_with_any_raw_data,markets_with_12_or_more_raw_records,close_available_records,mean_close_coverage_percentage,markets_with_any_close_estimate
+rice_fao,43,239,238,10039,2.315813953488372,0.0,1,1,10277,100.0,43
+rice_various,43,239,2284,7993,22.224651162790696,22.18,39,39,10277,100.0,43
+wheat_flour,43,239,1318,8959,12.826279069767441,11.3,25,25,10277,100.0,43

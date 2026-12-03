@@ -1,0 +1,24 @@
+{
+  "input_file": "D:\\NASA_POWER\\phase_01\\data\\raw\\LKA_RTFP_mkt_2007_2026-11-17.csv",
+  "analysis_start_month": "2007-01-01",
+  "analysis_end_month": "2026-11-01",
+  "expected_month_count": 239,
+  "physical_market_count": 43,
+  "national_aggregate_count": 1,
+  "national_average_included_in_main_analysis": false,
+  "commodities": [
+    "rice_various",
+    "wheat_flour",
+    "rice_fao"
+  ],
+  "summary_rows": 129,
+  "missing_period_rows": 419,
+  "notes": [
+    "Raw commodity columns and c_* close-estimate columns are assessed separately.",
+    "Trust-score distributions are reported separately from price availability.",
+    "The national Market Average is excluded from physical-market analysis by default.",
+    "Coverage uses a complete monthly calendar between the dataset-wide start and end months.",
+    "A trust score is not treated as proof that a price is a direct observation.",
+    "The script does not impute, replace, or modify source price values."
+  ]
+}

@@ -1,0 +1,7 @@
+market,commodity,series_type,expected_months,observed_months,missing_months,coverage_pct,longest_missing_run_months,longest_missing_start,longest_missing_end,value_min,value_max,value_mean
+Colombo City,rice_various,raw_price,239,214,25,89.54,14,2025-10,2026-11,35.12,252.08,97.89247663551402
+Colombo City,rice_various,closing_estimate,239,239,0,100.0,0,,,35.12,252.08,111.4476987447699
+Colombo City,wheat_flour,raw_price,239,238,1,99.58,1,2026-11,2026-11,40.18,431.72,116.85794117647062
+Colombo City,wheat_flour,closing_estimate,239,239,0,100.0,0,,,40.18,293.27,115.99405857740584
+Colombo City,rice_fao,raw_price,239,238,1,99.58,1,2026-11,2026-11,32.83,245.73,105.26819327731093
+Colombo City,rice_fao,closing_estimate,239,239,0,100.0,0,,,32.86,245.38,105.69769874476988
