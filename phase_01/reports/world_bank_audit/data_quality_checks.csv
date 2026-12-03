@@ -1,0 +1,18 @@
+check_name,status,observed,expected,explanation
+Total rows,INFO,10516,Dataset row count,Total number of records.
+Total columns,INFO,46,Dataset column count,Total number of columns.
+Invalid dates,PASS,0,0,Records with invalid or missing dates.
+Duplicate full rows,PASS,0,0,Identical duplicate records.
+Duplicate market-date keys,PASS,0,0,A market should have at most one record per month.
+Total unique markets,INFO,44,Observed market count,Includes aggregate records.
+Markets without coordinates,INFO,['Market Average'],Market Average is an aggregate record,Do not treat aggregate records as physical locations.
+Markets with inconsistent coordinates,PASS,[],No inconsistent coordinates,Checks whether a market has multiple coordinate values.
+Markets with multiple geo IDs,PASS,[],One geo_id per market,Checks geographic identifier consistency.
+Monthly completeness,PASS,[],No missing monthly records,Checks expected monthly records for each market.
+Currency consistency,PASS,['LKR'],One consistent currency,Checks currency values across the dataset.
+Invalid latitude values,PASS,0,0,Latitude must be between -90 and 90.
+Invalid longitude values,PASS,0,0,Longitude must be between -180 and 180.
+Negative values - rice_fao,PASS,0,0,Negative commodity prices require investigation.
+Negative values - rice_various,PASS,0,0,Negative commodity prices require investigation.
+Negative values - wheat_flour,PASS,0,0,Negative commodity prices require investigation.
+Spatial interpolation flag,INFO,{0: 10516},Inspect source documentation,Records the observed flag values without assuming their meaning.

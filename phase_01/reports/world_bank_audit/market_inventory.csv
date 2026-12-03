@@ -1,0 +1,45 @@
+market_name,latitude,longitude,geo_id,province,district,total_records,unique_months,first_date,last_date,has_coordinates,missing_coordinate_records,unique_geo_ids,unique_latitudes,unique_longitudes
+Ampara,7.28,81.67,gid_72800000816700000,Eastern,Ampara,239,239,2007-01-01,2026-11-01,True,0,1,1,1
+Anuradhapura,8.34,80.33,gid_83400000803300000,North Central,Anuradhapura,239,239,2007-01-01,2026-11-01,True,0,1,1,1
+Badulla,6.99,81.04,gid_69900000810400000,Uva,Badulla,239,239,2007-01-01,2026-11-01,True,0,1,1,1
+Bandarawela,6.83,80.99,gid_68300000809900000,Uva,Badulla,239,239,2007-01-01,2026-11-01,True,0,1,1,1
+Batticaloa,7.72,81.7,gid_77200000817000000,Eastern,Batticaloa,239,239,2007-01-01,2026-11-01,True,0,1,1,1
+Colombo City,6.93,79.85,gid_69300000798500000,Western,Colombo,239,239,2007-01-01,2026-11-01,True,0,1,1,1
+Dammbagalla,6.98,81.37,gid_69800000813700000,Uva,Moneragala,239,239,2007-01-01,2026-11-01,True,0,1,1,1
+Dehiattakandiya,7.66,81.05,gid_76600000810500000,Eastern,Ampara,239,239,2007-01-01,2026-11-01,True,0,1,1,1
+Economic Centre - Peliyagoda,6.97,79.9,gid_69700000799000000,Western,Gampaha,239,239,2007-01-01,2026-11-01,True,0,1,1,1
+Economic Centre-Dambulla,7.87,80.65,gid_78700000806500000,Central,Matale,239,239,2007-01-01,2026-11-01,True,0,1,1,1
+Economic Centre-Maradagahamula,7.23,79.99,gid_72300000799900000,Western,Gampaha,239,239,2007-01-01,2026-11-01,True,0,1,1,1
+Economic Centre-Pettah,6.93,79.86,gid_69300000798600000,Western,Colombo,239,239,2007-01-01,2026-11-01,True,0,1,1,1
+Embilipitiya,6.33,80.85,gid_63300000808500000,Sabaragamuwa,Ratnapura,239,239,2007-01-01,2026-11-01,True,0,1,1,1
+Fish market-Negombo,7.21,79.83,gid_72100000798300000,Western,Gampaha,239,239,2007-01-01,2026-11-01,True,0,1,1,1
+Fish market-Peliyagoda,6.97,79.89,gid_69700000798900000,Western,Gampaha,239,239,2007-01-01,2026-11-01,True,0,1,1,1
+Galenbindunuwewa,8.29,80.72,gid_82900000807200000,North Central,Anuradhapura,239,239,2007-01-01,2026-11-01,True,0,1,1,1
+Galle,6.04,80.22,gid_60400000802200000,Southern,Galle,239,239,2007-01-01,2026-11-01,True,0,1,1,1
+Gampaha,7.08,79.98,gid_70800000799800000,Western,Gampaha,239,239,2007-01-01,2026-11-01,True,0,1,1,1
+Hambantota,6.14,81.08,gid_61400000810800000,Southern,Hambantota,239,239,2007-01-01,2026-11-01,True,0,1,1,1
+Hanguranketha,7.18,80.78,gid_71800000807800000,Central,Nuwara Eliya,239,239,2007-01-01,2026-11-01,True,0,1,1,1
+Jaffna,9.66,80.01,gid_96600000800100000,Northern,Jaffna,239,239,2007-01-01,2026-11-01,True,0,1,1,1
+Kalutara,6.59,79.96,gid_65900000799600000,Western,Kalutara,239,239,2007-01-01,2026-11-01,True,0,1,1,1
+Kandy,7.29,80.59,gid_72900000805900000,Central,Kandy,239,239,2007-01-01,2026-11-01,True,0,1,1,1
+Kegalle,7.25,80.34,gid_72500000803400000,Sabaragamuwa,Kegalle,239,239,2007-01-01,2026-11-01,True,0,1,1,1
+Keppetipola (DEC},6.91,80.91,gid_69100000809100000,Uva,Badulla,239,239,2007-01-01,2026-11-01,True,0,1,1,1
+Kilinochchi,9.4,80.4,gid_94000000804000000,Northern,Kilinochchi,239,239,2007-01-01,2026-11-01,True,0,1,1,1
+Kurunegala,7.48,80.32,gid_74800000803200000,North Western,Kurunegala,239,239,2007-01-01,2026-11-01,True,0,1,1,1
+Mannar,8.98,79.9,gid_89800000799000000,Northern,Mannar,239,239,2007-01-01,2026-11-01,True,0,1,1,1
+Market Average,,,gid_lka_national_average,Market Average,Market Average,239,239,2007-01-01,2026-11-01,False,239,1,0,0
+Matale,7.47,80.62,gid_74700000806200000,Central,Matale,239,239,2007-01-01,2026-11-01,True,0,1,1,1
+Matara,5.95,80.52,gid_59500000805200000,Southern,Matara,239,239,2007-01-01,2026-11-01,True,0,1,1,1
+Meegoda(DEC),6.84,80.05,gid_68400000800500000,Western,Colombo,239,239,2007-01-01,2026-11-01,True,0,1,1,1
+Monaragala,6.87,81.23,gid_68700000812300000,Uva,Moneragala,239,239,2007-01-01,2026-11-01,True,0,1,1,1
+Mulaitivu,9.27,80.81,gid_92700000808100000,Northern,Mullattivu,239,239,2007-01-01,2026-11-01,True,0,1,1,1
+Mullativu,9.32,80.7,gid_93200000807000000,Northern,Mullattivu,239,239,2007-01-01,2026-11-01,True,0,1,1,1
+Nikaweratiya,7.75,80.12,gid_77500000801200000,North Western,Kurunegala,239,239,2007-01-01,2026-11-01,True,0,1,1,1
+Nuwara Eliya,6.95,80.75,gid_69500000807500000,Central,Nuwara Eliya,239,239,2007-01-01,2026-11-01,True,0,1,1,1
+Polonnaruwa,7.93,81.01,gid_79300000810100000,North Central,Polonnaruwa,239,239,2007-01-01,2026-11-01,True,0,1,1,1
+Puttalam,8.04,79.84,gid_80400000798400000,North Western,Puttalam,239,239,2007-01-01,2026-11-01,True,0,1,1,1
+Rathnapura,6.72,80.34,gid_67200000803400000,Sabaragamuwa,Ratnapura,239,239,2007-01-01,2026-11-01,True,0,1,1,1
+Thambuttegama,8.16,80.3,gid_81600000803000000,North Central,Anuradhapura,239,239,2007-01-01,2026-11-01,True,0,1,1,1
+Tissamaharama,6.28,81.29,gid_62800000812900000,Southern,Hambantota,239,239,2007-01-01,2026-11-01,True,0,1,1,1
+Trincomalee,8.57,81.23,gid_85700000812300000,Eastern,Trincomalee,239,239,2007-01-01,2026-11-01,True,0,1,1,1
+Vavuniya,8.75,80.5,gid_87500000805000000,Northern,Vavuniya,239,239,2007-01-01,2026-11-01,True,0,1,1,1
