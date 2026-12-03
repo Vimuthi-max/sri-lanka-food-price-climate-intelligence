@@ -1,0 +1,4 @@
+commodity,total_records,available_records,missing_records,coverage_percentage,total_markets,markets_with_data,markets_without_data,minimum_observations_per_market,maximum_observations_per_market
+rice_fao,10516,238,10278,2.26,44,1,43,0,238
+rice_various,10516,2382,8134,22.65,44,40,4,0,214
+wheat_flour,10516,1406,9110,13.37,44,26,18,0,238

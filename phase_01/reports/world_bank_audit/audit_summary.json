@@ -1,0 +1,16 @@
+{
+    "dataset_name": "Sri Lanka Monthly Food Price Estimates",
+    "total_rows": 10516,
+    "total_columns": 46,
+    "total_markets": 44,
+    "markets_with_coordinates": 43,
+    "markets_without_coordinates": 1,
+    "start_date": "2007-01-01",
+    "end_date": "2026-11-01",
+    "unique_months": 239,
+    "duplicate_rows": 0,
+    "duplicate_market_date_keys": 0,
+    "currency_values": [
+        "LKR"
+    ]
+}

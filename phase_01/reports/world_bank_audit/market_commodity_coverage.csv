@@ -1,0 +1,133 @@
+market_name,commodity,total_months,available_records,missing_records,coverage_percentage,first_available_date,last_available_date
+Ampara,rice_fao,239,0,239,0.0,,
+Anuradhapura,rice_fao,239,0,239,0.0,,
+Badulla,rice_fao,239,0,239,0.0,,
+Bandarawela,rice_fao,239,0,239,0.0,,
+Batticaloa,rice_fao,239,0,239,0.0,,
+Colombo City,rice_fao,239,238,1,99.58,2007-01-01,2026-10-01
+Dammbagalla,rice_fao,239,0,239,0.0,,
+Dehiattakandiya,rice_fao,239,0,239,0.0,,
+Economic Centre - Peliyagoda,rice_fao,239,0,239,0.0,,
+Economic Centre-Dambulla,rice_fao,239,0,239,0.0,,
+Economic Centre-Maradagahamula,rice_fao,239,0,239,0.0,,
+Economic Centre-Pettah,rice_fao,239,0,239,0.0,,
+Embilipitiya,rice_fao,239,0,239,0.0,,
+Fish market-Negombo,rice_fao,239,0,239,0.0,,
+Fish market-Peliyagoda,rice_fao,239,0,239,0.0,,
+Galenbindunuwewa,rice_fao,239,0,239,0.0,,
+Galle,rice_fao,239,0,239,0.0,,
+Gampaha,rice_fao,239,0,239,0.0,,
+Hambantota,rice_fao,239,0,239,0.0,,
+Hanguranketha,rice_fao,239,0,239,0.0,,
+Jaffna,rice_fao,239,0,239,0.0,,
+Kalutara,rice_fao,239,0,239,0.0,,
+Kandy,rice_fao,239,0,239,0.0,,
+Kegalle,rice_fao,239,0,239,0.0,,
+Keppetipola (DEC},rice_fao,239,0,239,0.0,,
+Kilinochchi,rice_fao,239,0,239,0.0,,
+Kurunegala,rice_fao,239,0,239,0.0,,
+Mannar,rice_fao,239,0,239,0.0,,
+Market Average,rice_fao,239,0,239,0.0,,
+Matale,rice_fao,239,0,239,0.0,,
+Matara,rice_fao,239,0,239,0.0,,
+Meegoda(DEC),rice_fao,239,0,239,0.0,,
+Monaragala,rice_fao,239,0,239,0.0,,
+Mulaitivu,rice_fao,239,0,239,0.0,,
+Mullativu,rice_fao,239,0,239,0.0,,
+Nikaweratiya,rice_fao,239,0,239,0.0,,
+Nuwara Eliya,rice_fao,239,0,239,0.0,,
+Polonnaruwa,rice_fao,239,0,239,0.0,,
+Puttalam,rice_fao,239,0,239,0.0,,
+Rathnapura,rice_fao,239,0,239,0.0,,
+Thambuttegama,rice_fao,239,0,239,0.0,,
+Tissamaharama,rice_fao,239,0,239,0.0,,
+Trincomalee,rice_fao,239,0,239,0.0,,
+Vavuniya,rice_fao,239,0,239,0.0,,
+Ampara,rice_various,239,98,141,41.0,2007-01-01,2025-09-01
+Anuradhapura,rice_various,239,61,178,25.52,2015-01-01,2025-09-01
+Badulla,rice_various,239,55,184,23.01,2015-01-01,2025-09-01
+Bandarawela,rice_various,239,17,222,7.11,2024-01-01,2025-09-01
+Batticaloa,rice_various,239,116,123,48.54,2007-01-01,2025-09-01
+Colombo City,rice_various,239,214,25,89.54,2007-01-01,2025-09-01
+Dammbagalla,rice_various,239,28,211,11.72,2023-06-01,2025-09-01
+Dehiattakandiya,rice_various,239,28,211,11.72,2023-06-01,2025-09-01
+Economic Centre - Peliyagoda,rice_various,239,0,239,0.0,,
+Economic Centre-Dambulla,rice_various,239,0,239,0.0,,
+Economic Centre-Maradagahamula,rice_various,239,14,225,5.86,2020-01-01,2021-04-01
+Economic Centre-Pettah,rice_various,239,14,225,5.86,2020-01-01,2021-04-01
+Embilipitiya,rice_various,239,28,211,11.72,2023-06-01,2025-09-01
+Fish market-Negombo,rice_various,239,0,239,0.0,,
+Fish market-Peliyagoda,rice_various,239,0,239,0.0,,
+Galenbindunuwewa,rice_various,239,23,216,9.62,2023-06-01,2025-09-01
+Galle,rice_various,239,53,186,22.18,2015-01-01,2025-09-01
+Gampaha,rice_various,239,57,182,23.85,2015-01-01,2025-09-01
+Hambantota,rice_various,239,52,187,21.76,2015-01-01,2025-09-01
+Hanguranketha,rice_various,239,26,213,10.88,2023-06-01,2025-09-01
+Jaffna,rice_various,239,112,127,46.86,2007-01-01,2025-09-01
+Kalutara,rice_various,239,59,180,24.69,2015-01-01,2025-09-01
+Kandy,rice_various,239,62,177,25.94,2015-01-01,2025-09-01
+Kegalle,rice_various,239,50,189,20.92,2016-02-01,2025-09-01
+Keppetipola (DEC},rice_various,239,28,211,11.72,2023-06-01,2025-09-01
+Kilinochchi,rice_various,239,95,144,39.75,2007-01-01,2025-09-01
+Kurunegala,rice_various,239,49,190,20.5,2015-07-01,2025-09-01
+Mannar,rice_various,239,106,133,44.35,2007-01-01,2025-09-01
+Market Average,rice_various,239,98,141,41.0,2007-01-01,2025-09-01
+Matale,rice_various,239,61,178,25.52,2015-01-01,2025-09-01
+Matara,rice_various,239,55,184,23.01,2015-01-01,2025-09-01
+Meegoda(DEC),rice_various,239,26,213,10.88,2023-06-01,2025-09-01
+Monaragala,rice_various,239,62,177,25.94,2015-01-01,2025-09-01
+Mulaitivu,rice_various,239,62,177,25.94,2007-01-01,2017-12-01
+Mullativu,rice_various,239,21,218,8.79,2023-06-01,2025-09-01
+Nikaweratiya,rice_various,239,25,214,10.46,2023-06-01,2025-09-01
+Nuwara Eliya,rice_various,239,62,177,25.94,2015-01-01,2025-09-01
+Polonnaruwa,rice_various,239,59,180,24.69,2015-02-01,2025-09-01
+Puttalam,rice_various,239,60,179,25.1,2015-01-01,2025-09-01
+Rathnapura,rice_various,239,58,181,24.27,2015-01-01,2025-09-01
+Thambuttegama,rice_various,239,27,212,11.3,2023-06-01,2025-09-01
+Tissamaharama,rice_various,239,19,220,7.95,2023-10-01,2025-09-01
+Trincomalee,rice_various,239,124,115,51.88,2007-01-01,2025-09-01
+Vavuniya,rice_various,239,118,121,49.37,2007-01-01,2025-09-01
+Ampara,wheat_flour,239,88,151,36.82,2007-01-01,2017-12-01
+Anuradhapura,wheat_flour,239,28,211,11.72,2015-01-01,2017-12-01
+Badulla,wheat_flour,239,28,211,11.72,2015-01-01,2017-12-01
+Bandarawela,wheat_flour,239,0,239,0.0,,
+Batticaloa,wheat_flour,239,90,149,37.66,2007-01-01,2017-12-01
+Colombo City,wheat_flour,239,238,1,99.58,2007-01-01,2026-10-01
+Dammbagalla,wheat_flour,239,0,239,0.0,,
+Dehiattakandiya,wheat_flour,239,0,239,0.0,,
+Economic Centre - Peliyagoda,wheat_flour,239,0,239,0.0,,
+Economic Centre-Dambulla,wheat_flour,239,0,239,0.0,,
+Economic Centre-Maradagahamula,wheat_flour,239,0,239,0.0,,
+Economic Centre-Pettah,wheat_flour,239,0,239,0.0,,
+Embilipitiya,wheat_flour,239,0,239,0.0,,
+Fish market-Negombo,wheat_flour,239,0,239,0.0,,
+Fish market-Peliyagoda,wheat_flour,239,0,239,0.0,,
+Galenbindunuwewa,wheat_flour,239,0,239,0.0,,
+Galle,wheat_flour,239,28,211,11.72,2015-01-01,2017-12-01
+Gampaha,wheat_flour,239,28,211,11.72,2015-01-01,2017-12-01
+Hambantota,wheat_flour,239,28,211,11.72,2015-01-01,2017-12-01
+Hanguranketha,wheat_flour,239,0,239,0.0,,
+Jaffna,wheat_flour,239,87,152,36.4,2007-01-01,2017-12-01
+Kalutara,wheat_flour,239,27,212,11.3,2015-01-01,2017-12-01
+Kandy,wheat_flour,239,27,212,11.3,2015-01-01,2017-12-01
+Kegalle,wheat_flour,239,15,224,6.28,2016-02-01,2017-12-01
+Keppetipola (DEC},wheat_flour,239,0,239,0.0,,
+Kilinochchi,wheat_flour,239,65,174,27.2,2007-01-01,2017-12-01
+Kurunegala,wheat_flour,239,27,212,11.3,2015-01-01,2017-12-01
+Mannar,wheat_flour,239,77,162,32.22,2007-01-01,2017-12-01
+Market Average,wheat_flour,239,88,151,36.82,2007-01-01,2017-12-01
+Matale,wheat_flour,239,27,212,11.3,2015-01-01,2017-12-01
+Matara,wheat_flour,239,27,212,11.3,2015-01-01,2017-12-01
+Meegoda(DEC),wheat_flour,239,0,239,0.0,,
+Monaragala,wheat_flour,239,27,212,11.3,2015-01-01,2017-12-01
+Mulaitivu,wheat_flour,239,71,168,29.71,2007-01-01,2017-12-01
+Mullativu,wheat_flour,239,0,239,0.0,,
+Nikaweratiya,wheat_flour,239,0,239,0.0,,
+Nuwara Eliya,wheat_flour,239,27,212,11.3,2015-01-01,2017-12-01
+Polonnaruwa,wheat_flour,239,27,212,11.3,2015-01-01,2017-12-01
+Puttalam,wheat_flour,239,27,212,11.3,2015-01-01,2017-12-01
+Rathnapura,wheat_flour,239,27,212,11.3,2015-01-01,2017-12-01
+Thambuttegama,wheat_flour,239,0,239,0.0,,
+Tissamaharama,wheat_flour,239,0,239,0.0,,
+Trincomalee,wheat_flour,239,89,150,37.24,2007-01-01,2017-12-01
+Vavuniya,wheat_flour,239,88,151,36.82,2007-01-01,2017-12-01
