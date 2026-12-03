@@ -1,0 +1,102 @@
+{
+  "source": "NASA POWER API",
+  "location": "Batticaloa",
+  "requested_coordinates": {
+    "latitude": 7.717,
+    "longitude": 81.7
+  },
+  "nasa_grid_coordinates": [
+    81.7,
+    7.717,
+    16.12
+  ],
+  "request": {
+    "start_date": "20070101",
+    "end_date": "20261101",
+    "parameters": [
+      "T2M",
+      "T2M_MAX",
+      "T2M_MIN",
+      "PRECTOTCORR",
+      "RH2M"
+    ],
+    "community": "AG",
+    "time_standard": "UTC"
+  },
+  "actual_date_range": {
+    "start": "2007-01-01",
+    "end": "2026-11-01"
+  },
+  "data_quality": {
+    "total_records": 7245,
+    "expected_calendar_days": 7245,
+    "missing_dates": 0,
+    "duplicate_records": 0,
+    "missing_values": {
+      "T2M": 0,
+      "T2M_MAX": 0,
+      "T2M_MIN": 0,
+      "PRECTOTCORR": 0,
+      "RH2M": 0
+    },
+    "missing_percentage": {
+      "T2M": 0.0,
+      "T2M_MAX": 0.0,
+      "T2M_MIN": 0.0,
+      "PRECTOTCORR": 0.0,
+      "RH2M": 0.0
+    }
+  },
+  "data_types": {
+    "date": "datetime64[us]",
+    "location": "str",
+    "latitude": "float64",
+    "longitude": "float64",
+    "T2M": "float64",
+    "T2M_MAX": "float64",
+    "T2M_MIN": "float64",
+    "PRECTOTCORR": "float64",
+    "RH2M": "float64"
+  },
+  "api_metadata": {
+    "header": {
+      "title": "NASA/POWER Source Native Resolution Daily Data",
+      "api": {
+        "version": "v2.10.5",
+        "name": "POWER Daily API"
+      },
+      "sources": [
+        "MERRA2",
+        "POWER"
+      ],
+      "fill_value": -999.0,
+      "time_standard": "UTC",
+      "start": "20070101",
+      "end": "20261101"
+    },
+    "parameters": {
+      "T2M": {
+        "units": "C",
+        "longname": "Temperature at 2 Meters"
+      },
+      "T2M_MAX": {
+        "units": "C",
+        "longname": "Temperature at 2 Meters Maximum"
+      },
+      "T2M_MIN": {
+        "units": "C",
+        "longname": "Temperature at 2 Meters Minimum"
+      },
+      "PRECTOTCORR": {
+        "units": "mm/day",
+        "longname": "Precipitation Corrected"
+      },
+      "RH2M": {
+        "units": "%",
+        "longname": "Relative Humidity at 2 Meters"
+      }
+    },
+    "messages": []
+  },
+  "extracted_at_utc": "2026-12-03T02:41:39.445871+00:00"
+}
