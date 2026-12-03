@@ -1,0 +1,382 @@
+﻿**********************
+Windows PowerShell transcript start
+Start time: 20261203140725
+Username: VIMUKTHI\ASUS
+RunAs User: VIMUKTHI\ASUS
+Configuration Name: 
+Machine: VIMUKTHI (Microsoft Windows NT 10.0.26300.0)
+Host Application: C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.exe -noexit -command try { . "c:\Users\ASUS\AppData\Local\Programs\Microsoft VS Code\fd90a6deb0\resources\app\out\vs\workbench\contrib\terminal\common\scripts\shellIntegration.ps1" } catch {}
+Process ID: 10388
+PSVersion: 5.1.26100.10068
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.10068
+BuildVersion: 10.0.26100.10068
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+
+==================================================
+COMPLETE COMMODITY SUITABILITY REVIEW
+==================================================
+
+[1] COMMODITY OVERVIEW
+
+commodity    market_count expected_months raw_available_records raw_missing_records mean_raw_coverage_percentage median_raw_coverage_percentage markets_with_any_raw_data markets_with_12_or_more_raw_records close_available_records
+---------    ------------ --------------- --------------------- ------------------- ---------------------------- ------------------------------ ------------------------- ----------------------------------- -----------------------
+rice_fao     43           239             238                   10039               2.315813953488372            0.0                            1                         1                                   10277                  
+rice_various 43           239             2284                  7993                22.224651162790696           22.18                          39                        39                                  10277                  
+wheat_flour  43           239             1318                  8959                12.826279069767441           11.3                           25                        25                                  10277
+
+==================================================
+COMMODITY: rice_various
+==================================================
+
+[2] ALL MARKET-LEVEL RESULTS
+
+market_name                    raw_available_records raw_coverage_percentage raw_longest_consecutive_missing_months close_available_records close_coverage_percentage close_longest_consecutive_missing_months trust_mean trust_median trust_min
+-----------                    --------------------- ----------------------- -------------------------------------- ----------------------- ------------------------- ---------------------------------------- ---------- ------------ ---------
+Colombo City                   214                   89.54                   14                                     239                     100.0                     0                                        10.0       10.0         10.0     
+Trincomalee                    124                   51.88                   62                                     239                     100.0                     0                                        9.7774     10.0         9.4      
+Vavuniya                       118                   49.37                   62                                     239                     100.0                     0                                        9.7695     9.9          9.4      
+Batticaloa                     116                   48.54                   65                                     239                     100.0                     0                                        9.7732     10.0         9.4      
+Jaffna                         112                   46.86                   63                                     239                     100.0                     0                                        9.7636     9.9          9.4      
+Mannar                         106                   44.35                   62                                     239                     100.0                     0                                        9.7527     9.9          9.4      
+Ampara                         98                    41.0                    66                                     239                     100.0                     0                                        9.7523     9.9          9.4      
+Kilinochchi                    95                    39.75                   65                                     239                     100.0                     0                                        9.7113     9.8          9.4      
+Monaragala                     62                    25.94                   96                                     239                     100.0                     0                                        9.5887     9.4          9.4      
+Nuwara Eliya                   62                    25.94                   96                                     239                     100.0                     0                                        9.5887     9.4          9.4      
+Mulaitivu                      62                    25.94                   107                                    239                     100.0                     0                                        9.6351     9.4          9.4      
+Kandy                          62                    25.94                   96                                     239                     100.0                     0                                        9.5887     9.4          9.4      
+Anuradhapura                   61                    25.52                   96                                     239                     100.0                     0                                        9.5858     9.4          9.4      
+Matale                         61                    25.52                   96                                     239                     100.0                     0                                        9.587      9.4          9.4      
+Puttalam                       60                    25.1                    96                                     239                     100.0                     0                                        9.5837     9.4          9.4      
+Kalutara                       59                    24.69                   96                                     239                     100.0                     0                                        9.587      9.4          9.4      
+Polonnaruwa                    59                    24.69                   97                                     239                     100.0                     0                                        9.5879     9.4          9.4      
+Rathnapura                     58                    24.27                   96                                     239                     100.0                     0                                        9.587      9.4          9.4      
+Gampaha                        57                    23.85                   96                                     239                     100.0                     0                                        9.5887     9.4          9.4      
+Badulla                        55                    23.01                   96                                     239                     100.0                     0                                        9.577      9.4          9.4      
+Matara                         55                    23.01                   96                                     239                     100.0                     0                                        9.5762     9.4          9.4      
+Galle                          53                    22.18                   96                                     239                     100.0                     0                                        9.5736     9.4          9.4      
+Hambantota                     52                    21.76                   96                                     239                     100.0                     0                                        9.572      9.4          9.4      
+Kegalle                        50                    20.92                   109                                    239                     100.0                     0                                        9.5561     9.4          9.4      
+Kurunegala                     49                    20.5                    102                                    239                     100.0                     0                                        9.5745     9.4          9.4      
+Dehiattakandiya                28                    11.72                   197                                    239                     100.0                     0                                        9.482      9.4          9.4      
+Dammbagalla                    28                    11.72                   197                                    239                     100.0                     0                                        9.482      9.4          9.4      
+Embilipitiya                   28                    11.72                   197                                    239                     100.0                     0                                        9.482      9.4          9.4      
+Keppetipola (DEC}              28                    11.72                   197                                    239                     100.0                     0                                        9.482      9.4          9.4      
+Thambuttegama                  27                    11.3                    197                                    239                     100.0                     0                                        9.482      9.4          9.4      
+Meegoda(DEC)                   26                    10.88                   197                                    239                     100.0                     0                                        9.4787     9.4          9.4      
+Hanguranketha                  26                    10.88                   197                                    239                     100.0                     0                                        9.4787     9.4          9.4      
+Nikaweratiya                   25                    10.46                   197                                    239                     100.0                     0                                        9.4812     9.4          9.4      
+Galenbindunuwewa               23                    9.62                    197                                    239                     100.0                     0                                        9.4795     9.4          9.4      
+Mullativu                      21                    8.79                    197                                    239                     100.0                     0                                        9.4699     9.4          9.4      
+Tissamaharama                  19                    7.95                    201                                    239                     100.0                     0                                        9.469      9.4          9.4      
+Bandarawela                    17                    7.11                    204                                    239                     100.0                     0                                        9.4582     9.4          9.4      
+Economic Centre-Maradagahamula 14                    5.86                    156                                    239                     100.0                     0                                        9.4494     9.4          9.4      
+Economic Centre-Pettah         14                    5.86                    156                                    239                     100.0                     0                                        9.4494     9.4          9.4      
+Economic Centre-Dambulla       0                     0.0                     239                                    239                     100.0                     0                                        9.4        9.4          9.4      
+Economic Centre - Peliyagoda   0                     0.0                     239                                    239                     100.0                     0                                        9.4        9.4          9.4      
+Fish market-Negombo            0                     0.0                     239                                    239                     100.0                     0                                        9.4        9.4          9.4      
+Fish market-Peliyagoda         0                     0.0                     239                                    239                     100.0                     0                                        9.4        9.4          9.4
+
+[3] LONGEST RAW-PRICE MISSING PERIODS
+
+market_name                    missing_start missing_end consecutive_missing_months
+-----------                    ------------- ----------- --------------------------
+Economic Centre-Dambulla       2007-01-01    2026-11-01  239                       
+Fish market-Peliyagoda         2007-01-01    2026-11-01  239                       
+Economic Centre - Peliyagoda   2007-01-01    2026-11-01  239                       
+Fish market-Negombo            2007-01-01    2026-11-01  239                       
+Bandarawela                    2007-01-01    2023-12-01  204                       
+Tissamaharama                  2007-01-01    2023-09-01  201                       
+Meegoda(DEC)                   2007-01-01    2023-05-01  197                       
+Thambuttegama                  2007-01-01    2023-05-01  197                       
+Dehiattakandiya                2007-01-01    2023-05-01  197                       
+Nikaweratiya                   2007-01-01    2023-05-01  197                       
+Mullativu                      2007-01-01    2023-05-01  197                       
+Dammbagalla                    2007-01-01    2023-05-01  197                       
+Embilipitiya                   2007-01-01    2023-05-01  197                       
+Hanguranketha                  2007-01-01    2023-05-01  197                       
+Galenbindunuwewa               2007-01-01    2023-05-01  197                       
+Keppetipola (DEC}              2007-01-01    2023-05-01  197                       
+Economic Centre-Pettah         2007-01-01    2019-12-01  156                       
+Economic Centre-Maradagahamula 2007-01-01    2019-12-01  156                       
+Kegalle                        2007-01-01    2016-01-01  109                       
+Mulaitivu                      2018-01-01    2026-11-01  107
+
+[4] LONGEST CLOSE-ESTIMATE MISSING PERIODS
+No close-estimate missing periods found.
+
+==================================================
+COMMODITY: wheat_flour
+==================================================
+
+[2] ALL MARKET-LEVEL RESULTS
+
+market_name                    raw_available_records raw_coverage_percentage raw_longest_consecutive_missing_months close_available_records close_coverage_percentage close_longest_consecutive_missing_months trust_mean trust_median trust_min
+-----------                    --------------------- ----------------------- -------------------------------------- ----------------------- ------------------------- ---------------------------------------- ---------- ------------ ---------
+Colombo City                   238                   99.58                   1                                      239                     100.0                     0                                        9.9946     10.0         9.8      
+Batticaloa                     90                    37.66                   107                                    239                     100.0                     0                                        9.146      9.2          8.4      
+Trincomalee                    89                    37.24                   107                                    239                     100.0                     0                                        9.1619     9.3          8.4      
+Vavuniya                       88                    36.82                   107                                    239                     100.0                     0                                        9.1444     9.3          8.4      
+Ampara                         88                    36.82                   107                                    239                     100.0                     0                                        9.0954     9.3          8.4      
+Jaffna                         87                    36.4                    107                                    239                     100.0                     0                                        9.1251     9.3          8.4      
+Mannar                         77                    32.22                   107                                    239                     100.0                     0                                        9.0849     9.2          8.4      
+Mulaitivu                      71                    29.71                   107                                    239                     100.0                     0                                        8.9017     8.4          8.4      
+Kilinochchi                    65                    27.2                    107                                    239                     100.0                     0                                        9.0013     9.0          8.4      
+Hambantota                     28                    11.72                   107                                    239                     100.0                     0                                        8.7004     8.4          8.4      
+Gampaha                        28                    11.72                   107                                    239                     100.0                     0                                        8.7172     8.4          8.4      
+Badulla                        28                    11.72                   107                                    239                     100.0                     0                                        8.7063     8.4          8.4      
+Galle                          28                    11.72                   107                                    239                     100.0                     0                                        8.7029     8.4          8.4      
+Anuradhapura                   28                    11.72                   107                                    239                     100.0                     0                                        8.7251     8.4          8.4      
+Kurunegala                     27                    11.3                    107                                    239                     100.0                     0                                        8.6908     8.4          8.4      
+Kalutara                       27                    11.3                    107                                    239                     100.0                     0                                        8.7209     8.4          8.4      
+Kandy                          27                    11.3                    107                                    239                     100.0                     0                                        8.7264     8.4          8.4      
+Polonnaruwa                    27                    11.3                    107                                    239                     100.0                     0                                        8.7192     8.4          8.4      
+Puttalam                       27                    11.3                    107                                    239                     100.0                     0                                        8.7192     8.4          8.4      
+Rathnapura                     27                    11.3                    107                                    239                     100.0                     0                                        8.7155     8.4          8.4      
+Nuwara Eliya                   27                    11.3                    107                                    239                     100.0                     0                                        8.7264     8.4          8.4      
+Matale                         27                    11.3                    107                                    239                     100.0                     0                                        8.723      8.4          8.4      
+Matara                         27                    11.3                    107                                    239                     100.0                     0                                        8.7071     8.4          8.4      
+Monaragala                     27                    11.3                    107                                    239                     100.0                     0                                        8.7264     8.4          8.4      
+Kegalle                        15                    6.28                    109                                    239                     100.0                     0                                        8.6502     8.4          8.4      
+Economic Centre-Dambulla       0                     0.0                     239                                    239                     100.0                     0                                        8.4        8.4          8.4      
+Economic Centre - Peliyagoda   0                     0.0                     239                                    239                     100.0                     0                                        8.4        8.4          8.4      
+Nikaweratiya                   0                     0.0                     239                                    239                     100.0                     0                                        8.5075     8.4          8.4      
+Economic Centre-Maradagahamula 0                     0.0                     239                                    239                     100.0                     0                                        8.4619     8.4          8.4      
+Dehiattakandiya                0                     0.0                     239                                    239                     100.0                     0                                        8.5134     8.4          8.4      
+Dammbagalla                    0                     0.0                     239                                    239                     100.0                     0                                        8.5134     8.4          8.4      
+Bandarawela                    0                     0.0                     239                                    239                     100.0                     0                                        8.4749     8.4          8.4      
+Thambuttegama                  0                     0.0                     239                                    239                     100.0                     0                                        8.5134     8.4          8.4      
+Tissamaharama                  0                     0.0                     239                                    239                     100.0                     0                                        8.4858     8.4          8.4      
+Galenbindunuwewa               0                     0.0                     239                                    239                     100.0                     0                                        8.5004     8.4          8.4      
+Fish market-Peliyagoda         0                     0.0                     239                                    239                     100.0                     0                                        8.4        8.4          8.4      
+Keppetipola (DEC}              0                     0.0                     239                                    239                     100.0                     0                                        8.5134     8.4          8.4      
+Hanguranketha                  0                     0.0                     239                                    239                     100.0                     0                                        8.5067     8.4          8.4      
+Fish market-Negombo            0                     0.0                     239                                    239                     100.0                     0                                        8.4        8.4          8.4      
+Economic Centre-Pettah         0                     0.0                     239                                    239                     100.0                     0                                        8.4619     8.4          8.4      
+Mullativu                      0                     0.0                     239                                    239                     100.0                     0                                        8.4921     8.4          8.4      
+Meegoda(DEC)                   0                     0.0                     239                                    239                     100.0                     0                                        8.5075     8.4          8.4      
+Embilipitiya                   0                     0.0                     239                                    239                     100.0                     0                                        8.5134     8.4          8.4
+
+[3] LONGEST RAW-PRICE MISSING PERIODS
+
+market_name                    missing_start missing_end consecutive_missing_months
+-----------                    ------------- ----------- --------------------------
+Economic Centre-Pettah         2007-01-01    2026-11-01  239                       
+Bandarawela                    2007-01-01    2026-11-01  239                       
+Embilipitiya                   2007-01-01    2026-11-01  239                       
+Meegoda(DEC)                   2007-01-01    2026-11-01  239                       
+Fish market-Negombo            2007-01-01    2026-11-01  239                       
+Dehiattakandiya                2007-01-01    2026-11-01  239                       
+Dammbagalla                    2007-01-01    2026-11-01  239                       
+Economic Centre - Peliyagoda   2007-01-01    2026-11-01  239                       
+Economic Centre-Maradagahamula 2007-01-01    2026-11-01  239                       
+Economic Centre-Dambulla       2007-01-01    2026-11-01  239                       
+Fish market-Peliyagoda         2007-01-01    2026-11-01  239                       
+Keppetipola (DEC}              2007-01-01    2026-11-01  239                       
+Hanguranketha                  2007-01-01    2026-11-01  239                       
+Tissamaharama                  2007-01-01    2026-11-01  239                       
+Thambuttegama                  2007-01-01    2026-11-01  239                       
+Galenbindunuwewa               2007-01-01    2026-11-01  239                       
+Nikaweratiya                   2007-01-01    2026-11-01  239                       
+Mullativu                      2007-01-01    2026-11-01  239                       
+Kegalle                        2007-01-01    2016-01-01  109                       
+Hambantota                     2018-01-01    2026-11-01  107
+
+[4] LONGEST CLOSE-ESTIMATE MISSING PERIODS
+No close-estimate missing periods found.
+
+==================================================
+COMMODITY: rice_fao
+==================================================
+
+[2] ALL MARKET-LEVEL RESULTS
+
+market_name                    raw_available_records raw_coverage_percentage raw_longest_consecutive_missing_months close_available_records close_coverage_percentage close_longest_consecutive_missing_months trust_mean trust_median trust_min
+-----------                    --------------------- ----------------------- -------------------------------------- ----------------------- ------------------------- ---------------------------------------- ---------- ------------ ---------
+Colombo City                   238                   99.58                   1                                      239                     100.0                     0                                        9.9996     10.0         9.9      
+Matale                         0                     0.0                     239                                    239                     100.0                     0                                        9.3293     9.2          9.2      
+Mannar                         0                     0.0                     239                                    239                     100.0                     0                                        9.4707     9.5          9.2      
+Matara                         0                     0.0                     239                                    239                     100.0                     0                                        9.3218     9.2          9.2      
+Monaragala                     0                     0.0                     239                                    239                     100.0                     0                                        9.3305     9.2          9.2      
+Meegoda(DEC)                   0                     0.0                     239                                    239                     100.0                     0                                        9.2414     9.2          9.2      
+Keppetipola (DEC}              0                     0.0                     239                                    239                     100.0                     0                                        9.246      9.2          9.2      
+Kegalle                        0                     0.0                     239                                    239                     100.0                     0                                        9.2987     9.2          9.2      
+Kilinochchi                    0                     0.0                     239                                    239                     100.0                     0                                        9.4402     9.4          9.2      
+Kandy                          0                     0.0                     239                                    239                     100.0                     0                                        9.3305     9.2          9.2      
+Kurunegala                     0                     0.0                     239                                    239                     100.0                     0                                        9.3109     9.2          9.2      
+Mulaitivu                      0                     0.0                     239                                    239                     100.0                     0                                        9.3987     9.2          9.2      
+Thambuttegama                  0                     0.0                     239                                    239                     100.0                     0                                        9.241      9.2          9.2      
+Rathnapura                     0                     0.0                     239                                    239                     100.0                     0                                        9.3251     9.2          9.2      
+Tissamaharama                  0                     0.0                     239                                    239                     100.0                     0                                        9.2318     9.2          9.2      
+Vavuniya                       0                     0.0                     239                                    239                     100.0                     0                                        9.4967     9.6          9.2      
+Trincomalee                    0                     0.0                     239                                    239                     100.0                     0                                        9.5046     9.6          9.2      
+Nikaweratiya                   0                     0.0                     239                                    239                     100.0                     0                                        9.2385     9.2          9.2      
+Mullativu                      0                     0.0                     239                                    239                     100.0                     0                                        9.2339     9.2          9.2      
+Nuwara Eliya                   0                     0.0                     239                                    239                     100.0                     0                                        9.3305     9.2          9.2      
+Puttalam                       0                     0.0                     239                                    239                     100.0                     0                                        9.328      9.2          9.2      
+Polonnaruwa                    0                     0.0                     239                                    239                     100.0                     0                                        9.3234     9.2          9.2      
+Dehiattakandiya                0                     0.0                     239                                    239                     100.0                     0                                        9.246      9.2          9.2      
+Dammbagalla                    0                     0.0                     239                                    239                     100.0                     0                                        9.246      9.2          9.2      
+Economic Centre - Peliyagoda   0                     0.0                     239                                    239                     100.0                     0                                        9.2        9.2          9.2      
+Economic Centre-Maradagahamula 0                     0.0                     239                                    239                     100.0                     0                                        9.2222     9.2          9.2      
+Economic Centre-Dambulla       0                     0.0                     239                                    239                     100.0                     0                                        9.2        9.2          9.2      
+Anuradhapura                   0                     0.0                     239                                    239                     100.0                     0                                        9.3305     9.2          9.2      
+Ampara                         0                     0.0                     239                                    239                     100.0                     0                                        9.4762     9.5          9.2      
+Badulla                        0                     0.0                     239                                    239                     100.0                     0                                        9.3197     9.2          9.2      
+Batticaloa                     0                     0.0                     239                                    239                     100.0                     0                                        9.4941     9.5          9.2      
+Bandarawela                    0                     0.0                     239                                    239                     100.0                     0                                        9.2264     9.2          9.2      
+Economic Centre-Pettah         0                     0.0                     239                                    239                     100.0                     0                                        9.2222     9.2          9.2      
+Hambantota                     0                     0.0                     239                                    239                     100.0                     0                                        9.3192     9.2          9.2      
+Gampaha                        0                     0.0                     239                                    239                     100.0                     0                                        9.3255     9.2          9.2      
+Hanguranketha                  0                     0.0                     239                                    239                     100.0                     0                                        9.2427     9.2          9.2      
+Kalutara                       0                     0.0                     239                                    239                     100.0                     0                                        9.323      9.2          9.2      
+Jaffna                         0                     0.0                     239                                    239                     100.0                     0                                        9.4883     9.5          9.2      
+Fish market-Negombo            0                     0.0                     239                                    239                     100.0                     0                                        9.2        9.2          9.2      
+Embilipitiya                   0                     0.0                     239                                    239                     100.0                     0                                        9.246      9.2          9.2      
+Fish market-Peliyagoda         0                     0.0                     239                                    239                     100.0                     0                                        9.2        9.2          9.2      
+Galle                          0                     0.0                     239                                    239                     100.0                     0                                        9.3222     9.2          9.2      
+Galenbindunuwewa               0                     0.0                     239                                    239                     100.0                     0                                        9.2381     9.2          9.2
+
+[3] LONGEST RAW-PRICE MISSING PERIODS
+
+market_name       missing_start missing_end consecutive_missing_months
+-----------       ------------- ----------- --------------------------
+Matale            2007-01-01    2026-11-01  239                       
+Mannar            2007-01-01    2026-11-01  239                       
+Matara            2007-01-01    2026-11-01  239                       
+Monaragala        2007-01-01    2026-11-01  239                       
+Meegoda(DEC)      2007-01-01    2026-11-01  239                       
+Kegalle           2007-01-01    2026-11-01  239                       
+Kandy             2007-01-01    2026-11-01  239                       
+Keppetipola (DEC} 2007-01-01    2026-11-01  239                       
+Kurunegala        2007-01-01    2026-11-01  239                       
+Kilinochchi       2007-01-01    2026-11-01  239                       
+Mulaitivu         2007-01-01    2026-11-01  239                       
+Thambuttegama     2007-01-01    2026-11-01  239                       
+Rathnapura        2007-01-01    2026-11-01  239                       
+Tissamaharama     2007-01-01    2026-11-01  239                       
+Vavuniya          2007-01-01    2026-11-01  239                       
+Trincomalee       2007-01-01    2026-11-01  239                       
+Nikaweratiya      2007-01-01    2026-11-01  239                       
+Mullativu         2007-01-01    2026-11-01  239                       
+Nuwara Eliya      2007-01-01    2026-11-01  239                       
+Puttalam          2007-01-01    2026-11-01  239
+
+[4] LONGEST CLOSE-ESTIMATE MISSING PERIODS
+No close-estimate missing periods found.
+
+==================================================
+[5] NATIONAL AVERAGE RESULTS
+==================================================
+
+
+market_name                              : Market Average
+geo_id                                   : gid_lka_national_average
+commodity                                : rice_various
+expected_months                          : 239
+source_market_month_rows                 : 239
+duplicate_month_rows                     : 0
+raw_available_records                    : 98
+raw_missing_records                      : 141
+raw_coverage_percentage                  : 41.0
+raw_longest_consecutive_missing_months   : 66
+raw_missing_period_count                 : 9
+close_available_records                  : 239
+close_missing_records                    : 0
+close_coverage_percentage                : 100.0
+close_longest_consecutive_missing_months : 0
+close_missing_period_count               : 0
+raw_and_close_both_available             : 98
+raw_missing_but_close_available          : 141
+raw_available_but_close_missing          : 0
+trust_records                            : 239
+trust_missing_records                    : 0
+trust_mean                               : 9.7778
+trust_median                             : 9.8
+trust_min                                : 9.5
+trust_max                                : 10.0
+trust_records_where_raw_price_available  : 98
+trust_mean_where_raw_price_available     : 9.8847
+trust_out_of_1_to_10_range               : 0
+trust_count_1_5                          : 0
+trust_count_6_7                          : 0
+trust_count_8_9                          : 0
+trust_count_10                           : 39
+
+market_name                              : Market Average
+geo_id                                   : gid_lka_national_average
+commodity                                : wheat_flour
+expected_months                          : 239
+source_market_month_rows                 : 239
+duplicate_month_rows                     : 0
+raw_available_records                    : 88
+raw_missing_records                      : 151
+raw_coverage_percentage                  : 36.82
+raw_longest_consecutive_missing_months   : 107
+raw_missing_period_count                 : 7
+close_available_records                  : 239
+close_missing_records                    : 0
+close_coverage_percentage                : 100.0
+close_longest_consecutive_missing_months : 0
+close_missing_period_count               : 0
+raw_and_close_both_available             : 88
+raw_missing_but_close_available          : 151
+raw_available_but_close_missing          : 0
+trust_records                            : 239
+trust_missing_records                    : 0
+trust_mean                               : 8.9347
+trust_median                             : 9.0
+trust_min                                : 8.5
+trust_max                                : 9.5
+trust_records_where_raw_price_available  : 88
+trust_mean_where_raw_price_available     : 9.0909
+trust_out_of_1_to_10_range               : 0
+trust_count_1_5                          : 0
+trust_count_6_7                          : 0
+trust_count_8_9                          : 137
+trust_count_10                           : 0
+
+market_name                              : Market Average
+geo_id                                   : gid_lka_national_average
+commodity                                : rice_fao
+expected_months                          : 239
+source_market_month_rows                 : 239
+duplicate_month_rows                     : 0
+raw_available_records                    : 0
+raw_missing_records                      : 239
+raw_coverage_percentage                  : 0.0
+raw_longest_consecutive_missing_months   : 239
+raw_missing_period_count                 : 1
+close_available_records                  : 239
+close_missing_records                    : 0
+close_coverage_percentage                : 100.0
+close_longest_consecutive_missing_months : 0
+close_missing_period_count               : 0
+raw_and_close_both_available             : 0
+raw_missing_but_close_available          : 239
+raw_available_but_close_missing          : 0
+trust_records                            : 239
+trust_missing_records                    : 0
+trust_mean                               : 9.4724
+trust_median                             : 9.5
+trust_min                                : 9.3
+trust_max                                : 9.7
+trust_records_where_raw_price_available  : 0
+trust_mean_where_raw_price_available     : 
+trust_out_of_1_to_10_range               : 0
+trust_count_1_5                          : 0
+trust_count_6_7                          : 0
+trust_count_8_9                          : 0
+trust_count_10                           : 0
+
+==================================================
+REVIEW COMPLETED
+==================================================
+**********************
+Windows PowerShell transcript end
+End time: 20261203140725
+**********************

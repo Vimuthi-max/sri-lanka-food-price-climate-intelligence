@@ -1,0 +1,420 @@
+market_name,geo_id,commodity,field_type,missing_start,missing_end,consecutive_missing_months
+Ampara,gid_72800000816700000,rice_various,raw_price,2007-12-01,2007-12-01,1
+Ampara,gid_72800000816700000,rice_various,raw_price,2008-09-01,2008-12-01,4
+Ampara,gid_72800000816700000,rice_various,raw_price,2009-02-01,2009-12-01,11
+Ampara,gid_72800000816700000,rice_various,raw_price,2011-01-01,2011-05-01,5
+Ampara,gid_72800000816700000,rice_various,raw_price,2012-01-01,2014-12-01,36
+Ampara,gid_72800000816700000,rice_various,raw_price,2016-01-01,2016-01-01,1
+Ampara,gid_72800000816700000,rice_various,raw_price,2017-02-01,2017-04-01,3
+Ampara,gid_72800000816700000,rice_various,raw_price,2017-12-01,2023-05-01,66
+Ampara,gid_72800000816700000,rice_various,raw_price,2025-10-01,2026-11-01,14
+Ampara,gid_72800000816700000,wheat_flour,raw_price,2007-12-01,2007-12-01,1
+Ampara,gid_72800000816700000,wheat_flour,raw_price,2008-09-01,2008-12-01,4
+Ampara,gid_72800000816700000,wheat_flour,raw_price,2012-08-01,2014-12-01,29
+Ampara,gid_72800000816700000,wheat_flour,raw_price,2016-01-01,2016-01-01,1
+Ampara,gid_72800000816700000,wheat_flour,raw_price,2016-06-01,2016-07-01,2
+Ampara,gid_72800000816700000,wheat_flour,raw_price,2016-09-01,2017-03-01,7
+Ampara,gid_72800000816700000,wheat_flour,raw_price,2018-01-01,2026-11-01,107
+Ampara,gid_72800000816700000,rice_fao,raw_price,2007-01-01,2026-11-01,239
+Anuradhapura,gid_83400000803300000,rice_various,raw_price,2007-01-01,2014-12-01,96
+Anuradhapura,gid_83400000803300000,rice_various,raw_price,2016-01-01,2016-01-01,1
+Anuradhapura,gid_83400000803300000,rice_various,raw_price,2017-02-01,2017-03-01,2
+Anuradhapura,gid_83400000803300000,rice_various,raw_price,2018-01-01,2023-05-01,65
+Anuradhapura,gid_83400000803300000,rice_various,raw_price,2025-10-01,2026-11-01,14
+Anuradhapura,gid_83400000803300000,wheat_flour,raw_price,2007-01-01,2014-12-01,96
+Anuradhapura,gid_83400000803300000,wheat_flour,raw_price,2016-01-01,2016-01-01,1
+Anuradhapura,gid_83400000803300000,wheat_flour,raw_price,2016-09-01,2017-03-01,7
+Anuradhapura,gid_83400000803300000,wheat_flour,raw_price,2018-01-01,2026-11-01,107
+Anuradhapura,gid_83400000803300000,rice_fao,raw_price,2007-01-01,2026-11-01,239
+Badulla,gid_69900000810400000,rice_various,raw_price,2007-01-01,2014-12-01,96
+Badulla,gid_69900000810400000,rice_various,raw_price,2016-01-01,2016-01-01,1
+Badulla,gid_69900000810400000,rice_various,raw_price,2017-02-01,2017-03-01,2
+Badulla,gid_69900000810400000,rice_various,raw_price,2017-12-01,2018-02-01,3
+Badulla,gid_69900000810400000,rice_various,raw_price,2018-04-01,2023-06-01,63
+Badulla,gid_69900000810400000,rice_various,raw_price,2025-01-01,2025-02-01,2
+Badulla,gid_69900000810400000,rice_various,raw_price,2025-04-01,2025-06-01,3
+Badulla,gid_69900000810400000,rice_various,raw_price,2025-10-01,2026-11-01,14
+Badulla,gid_69900000810400000,wheat_flour,raw_price,2007-01-01,2014-12-01,96
+Badulla,gid_69900000810400000,wheat_flour,raw_price,2016-01-01,2016-01-01,1
+Badulla,gid_69900000810400000,wheat_flour,raw_price,2016-09-01,2017-03-01,7
+Badulla,gid_69900000810400000,wheat_flour,raw_price,2018-01-01,2026-11-01,107
+Badulla,gid_69900000810400000,rice_fao,raw_price,2007-01-01,2026-11-01,239
+Bandarawela,gid_68300000809900000,rice_various,raw_price,2007-01-01,2023-12-01,204
+Bandarawela,gid_68300000809900000,rice_various,raw_price,2024-02-01,2024-04-01,3
+Bandarawela,gid_68300000809900000,rice_various,raw_price,2025-01-01,2025-01-01,1
+Bandarawela,gid_68300000809900000,rice_various,raw_price,2025-10-01,2026-11-01,14
+Bandarawela,gid_68300000809900000,wheat_flour,raw_price,2007-01-01,2026-11-01,239
+Bandarawela,gid_68300000809900000,rice_fao,raw_price,2007-01-01,2026-11-01,239
+Batticaloa,gid_77200000817000000,rice_various,raw_price,2007-12-01,2007-12-01,1
+Batticaloa,gid_77200000817000000,rice_various,raw_price,2008-09-01,2008-12-01,4
+Batticaloa,gid_77200000817000000,rice_various,raw_price,2012-08-01,2014-12-01,29
+Batticaloa,gid_77200000817000000,rice_various,raw_price,2015-10-01,2016-01-01,4
+Batticaloa,gid_77200000817000000,rice_various,raw_price,2017-02-01,2017-03-01,2
+Batticaloa,gid_77200000817000000,rice_various,raw_price,2018-01-01,2023-05-01,65
+Batticaloa,gid_77200000817000000,rice_various,raw_price,2024-09-01,2024-11-01,3
+Batticaloa,gid_77200000817000000,rice_various,raw_price,2025-05-01,2025-05-01,1
+Batticaloa,gid_77200000817000000,rice_various,raw_price,2025-10-01,2026-11-01,14
+Batticaloa,gid_77200000817000000,wheat_flour,raw_price,2007-12-01,2007-12-01,1
+Batticaloa,gid_77200000817000000,wheat_flour,raw_price,2008-09-01,2008-12-01,4
+Batticaloa,gid_77200000817000000,wheat_flour,raw_price,2012-08-01,2014-12-01,29
+Batticaloa,gid_77200000817000000,wheat_flour,raw_price,2016-01-01,2016-01-01,1
+Batticaloa,gid_77200000817000000,wheat_flour,raw_price,2016-09-01,2017-03-01,7
+Batticaloa,gid_77200000817000000,wheat_flour,raw_price,2018-01-01,2026-11-01,107
+Batticaloa,gid_77200000817000000,rice_fao,raw_price,2007-01-01,2026-11-01,239
+Colombo City,gid_69300000798500000,rice_various,raw_price,2022-07-01,2023-05-01,11
+Colombo City,gid_69300000798500000,rice_various,raw_price,2025-10-01,2026-11-01,14
+Colombo City,gid_69300000798500000,wheat_flour,raw_price,2026-11-01,2026-11-01,1
+Colombo City,gid_69300000798500000,rice_fao,raw_price,2026-11-01,2026-11-01,1
+Dammbagalla,gid_69800000813700000,rice_various,raw_price,2007-01-01,2023-05-01,197
+Dammbagalla,gid_69800000813700000,rice_various,raw_price,2025-10-01,2026-11-01,14
+Dammbagalla,gid_69800000813700000,wheat_flour,raw_price,2007-01-01,2026-11-01,239
+Dammbagalla,gid_69800000813700000,rice_fao,raw_price,2007-01-01,2026-11-01,239
+Dehiattakandiya,gid_76600000810500000,rice_various,raw_price,2007-01-01,2023-05-01,197
+Dehiattakandiya,gid_76600000810500000,rice_various,raw_price,2025-10-01,2026-11-01,14
+Dehiattakandiya,gid_76600000810500000,wheat_flour,raw_price,2007-01-01,2026-11-01,239
+Dehiattakandiya,gid_76600000810500000,rice_fao,raw_price,2007-01-01,2026-11-01,239
+Economic Centre - Peliyagoda,gid_69700000799000000,rice_various,raw_price,2007-01-01,2026-11-01,239
+Economic Centre - Peliyagoda,gid_69700000799000000,wheat_flour,raw_price,2007-01-01,2026-11-01,239
+Economic Centre - Peliyagoda,gid_69700000799000000,rice_fao,raw_price,2007-01-01,2026-11-01,239
+Economic Centre-Dambulla,gid_78700000806500000,rice_various,raw_price,2007-01-01,2026-11-01,239
+Economic Centre-Dambulla,gid_78700000806500000,wheat_flour,raw_price,2007-01-01,2026-11-01,239
+Economic Centre-Dambulla,gid_78700000806500000,rice_fao,raw_price,2007-01-01,2026-11-01,239
+Economic Centre-Maradagahamula,gid_72300000799900000,rice_various,raw_price,2007-01-01,2019-12-01,156
+Economic Centre-Maradagahamula,gid_72300000799900000,rice_various,raw_price,2020-11-01,2020-12-01,2
+Economic Centre-Maradagahamula,gid_72300000799900000,rice_various,raw_price,2021-05-01,2026-11-01,67
+Economic Centre-Maradagahamula,gid_72300000799900000,wheat_flour,raw_price,2007-01-01,2026-11-01,239
+Economic Centre-Maradagahamula,gid_72300000799900000,rice_fao,raw_price,2007-01-01,2026-11-01,239
+Economic Centre-Pettah,gid_69300000798600000,rice_various,raw_price,2007-01-01,2019-12-01,156
+Economic Centre-Pettah,gid_69300000798600000,rice_various,raw_price,2020-11-01,2020-12-01,2
+Economic Centre-Pettah,gid_69300000798600000,rice_various,raw_price,2021-05-01,2026-11-01,67
+Economic Centre-Pettah,gid_69300000798600000,wheat_flour,raw_price,2007-01-01,2026-11-01,239
+Economic Centre-Pettah,gid_69300000798600000,rice_fao,raw_price,2007-01-01,2026-11-01,239
+Embilipitiya,gid_63300000808500000,rice_various,raw_price,2007-01-01,2023-05-01,197
+Embilipitiya,gid_63300000808500000,rice_various,raw_price,2025-10-01,2026-11-01,14
+Embilipitiya,gid_63300000808500000,wheat_flour,raw_price,2007-01-01,2026-11-01,239
+Embilipitiya,gid_63300000808500000,rice_fao,raw_price,2007-01-01,2026-11-01,239
+Fish market-Negombo,gid_72100000798300000,rice_various,raw_price,2007-01-01,2026-11-01,239
+Fish market-Negombo,gid_72100000798300000,wheat_flour,raw_price,2007-01-01,2026-11-01,239
+Fish market-Negombo,gid_72100000798300000,rice_fao,raw_price,2007-01-01,2026-11-01,239
+Fish market-Peliyagoda,gid_69700000798900000,rice_various,raw_price,2007-01-01,2026-11-01,239
+Fish market-Peliyagoda,gid_69700000798900000,wheat_flour,raw_price,2007-01-01,2026-11-01,239
+Fish market-Peliyagoda,gid_69700000798900000,rice_fao,raw_price,2007-01-01,2026-11-01,239
+Galenbindunuwewa,gid_82900000807200000,rice_various,raw_price,2007-01-01,2023-05-01,197
+Galenbindunuwewa,gid_82900000807200000,rice_various,raw_price,2024-08-01,2024-11-01,4
+Galenbindunuwewa,gid_82900000807200000,rice_various,raw_price,2025-05-01,2025-05-01,1
+Galenbindunuwewa,gid_82900000807200000,rice_various,raw_price,2025-10-01,2026-11-01,14
+Galenbindunuwewa,gid_82900000807200000,wheat_flour,raw_price,2007-01-01,2026-11-01,239
+Galenbindunuwewa,gid_82900000807200000,rice_fao,raw_price,2007-01-01,2026-11-01,239
+Galle,gid_60400000802200000,rice_various,raw_price,2007-01-01,2014-12-01,96
+Galle,gid_60400000802200000,rice_various,raw_price,2016-01-01,2016-01-01,1
+Galle,gid_60400000802200000,rice_various,raw_price,2016-09-01,2016-09-01,1
+Galle,gid_60400000802200000,rice_various,raw_price,2017-02-01,2017-07-01,6
+Galle,gid_60400000802200000,rice_various,raw_price,2017-10-01,2023-05-01,68
+Galle,gid_60400000802200000,rice_various,raw_price,2025-10-01,2026-11-01,14
+Galle,gid_60400000802200000,wheat_flour,raw_price,2007-01-01,2014-12-01,96
+Galle,gid_60400000802200000,wheat_flour,raw_price,2016-01-01,2016-01-01,1
+Galle,gid_60400000802200000,wheat_flour,raw_price,2016-09-01,2017-03-01,7
+Galle,gid_60400000802200000,wheat_flour,raw_price,2018-01-01,2026-11-01,107
+Galle,gid_60400000802200000,rice_fao,raw_price,2007-01-01,2026-11-01,239
+Gampaha,gid_70800000799800000,rice_various,raw_price,2007-01-01,2014-12-01,96
+Gampaha,gid_70800000799800000,rice_various,raw_price,2016-01-01,2016-01-01,1
+Gampaha,gid_70800000799800000,rice_various,raw_price,2017-02-01,2017-04-01,3
+Gampaha,gid_70800000799800000,rice_various,raw_price,2018-01-01,2018-02-01,2
+Gampaha,gid_70800000799800000,rice_various,raw_price,2018-04-01,2023-05-01,62
+Gampaha,gid_70800000799800000,rice_various,raw_price,2024-03-01,2024-06-01,4
+Gampaha,gid_70800000799800000,rice_various,raw_price,2025-10-01,2026-11-01,14
+Gampaha,gid_70800000799800000,wheat_flour,raw_price,2007-01-01,2014-12-01,96
+Gampaha,gid_70800000799800000,wheat_flour,raw_price,2016-01-01,2016-01-01,1
+Gampaha,gid_70800000799800000,wheat_flour,raw_price,2016-09-01,2017-03-01,7
+Gampaha,gid_70800000799800000,wheat_flour,raw_price,2018-01-01,2026-11-01,107
+Gampaha,gid_70800000799800000,rice_fao,raw_price,2007-01-01,2026-11-01,239
+Hambantota,gid_61400000810800000,rice_various,raw_price,2007-01-01,2014-12-01,96
+Hambantota,gid_61400000810800000,rice_various,raw_price,2016-01-01,2016-01-01,1
+Hambantota,gid_61400000810800000,rice_various,raw_price,2017-02-01,2017-06-01,5
+Hambantota,gid_61400000810800000,rice_various,raw_price,2017-10-01,2023-05-01,68
+Hambantota,gid_61400000810800000,rice_various,raw_price,2025-01-01,2025-01-01,1
+Hambantota,gid_61400000810800000,rice_various,raw_price,2025-06-01,2025-07-01,2
+Hambantota,gid_61400000810800000,rice_various,raw_price,2025-10-01,2026-11-01,14
+Hambantota,gid_61400000810800000,wheat_flour,raw_price,2007-01-01,2014-12-01,96
+Hambantota,gid_61400000810800000,wheat_flour,raw_price,2016-01-01,2016-01-01,1
+Hambantota,gid_61400000810800000,wheat_flour,raw_price,2016-09-01,2017-03-01,7
+Hambantota,gid_61400000810800000,wheat_flour,raw_price,2018-01-01,2026-11-01,107
+Hambantota,gid_61400000810800000,rice_fao,raw_price,2007-01-01,2026-11-01,239
+Hanguranketha,gid_71800000807800000,rice_various,raw_price,2007-01-01,2023-05-01,197
+Hanguranketha,gid_71800000807800000,rice_various,raw_price,2025-06-01,2025-07-01,2
+Hanguranketha,gid_71800000807800000,rice_various,raw_price,2025-10-01,2026-11-01,14
+Hanguranketha,gid_71800000807800000,wheat_flour,raw_price,2007-01-01,2026-11-01,239
+Hanguranketha,gid_71800000807800000,rice_fao,raw_price,2007-01-01,2026-11-01,239
+Jaffna,gid_96600000800100000,rice_various,raw_price,2007-12-01,2007-12-01,1
+Jaffna,gid_96600000800100000,rice_various,raw_price,2008-09-01,2008-12-01,4
+Jaffna,gid_96600000800100000,rice_various,raw_price,2012-08-01,2014-12-01,29
+Jaffna,gid_96600000800100000,rice_various,raw_price,2015-10-01,2016-01-01,4
+Jaffna,gid_96600000800100000,rice_various,raw_price,2017-02-01,2017-06-01,5
+Jaffna,gid_96600000800100000,rice_various,raw_price,2017-10-01,2017-11-01,2
+Jaffna,gid_96600000800100000,rice_various,raw_price,2018-01-01,2018-02-01,2
+Jaffna,gid_96600000800100000,rice_various,raw_price,2018-04-01,2023-06-01,63
+Jaffna,gid_96600000800100000,rice_various,raw_price,2025-04-01,2025-06-01,3
+Jaffna,gid_96600000800100000,rice_various,raw_price,2025-10-01,2026-11-01,14
+Jaffna,gid_96600000800100000,wheat_flour,raw_price,2007-12-01,2007-12-01,1
+Jaffna,gid_96600000800100000,wheat_flour,raw_price,2008-09-01,2009-01-01,5
+Jaffna,gid_96600000800100000,wheat_flour,raw_price,2009-06-01,2009-06-01,1
+Jaffna,gid_96600000800100000,wheat_flour,raw_price,2012-08-01,2014-12-01,29
+Jaffna,gid_96600000800100000,wheat_flour,raw_price,2016-01-01,2016-01-01,1
+Jaffna,gid_96600000800100000,wheat_flour,raw_price,2016-09-01,2017-03-01,7
+Jaffna,gid_96600000800100000,wheat_flour,raw_price,2017-05-01,2017-05-01,1
+Jaffna,gid_96600000800100000,wheat_flour,raw_price,2018-01-01,2026-11-01,107
+Jaffna,gid_96600000800100000,rice_fao,raw_price,2007-01-01,2026-11-01,239
+Kalutara,gid_65900000799600000,rice_various,raw_price,2007-01-01,2014-12-01,96
+Kalutara,gid_65900000799600000,rice_various,raw_price,2016-01-01,2016-01-01,1
+Kalutara,gid_65900000799600000,rice_various,raw_price,2017-02-01,2017-04-01,3
+Kalutara,gid_65900000799600000,rice_various,raw_price,2017-12-01,2018-02-01,3
+Kalutara,gid_65900000799600000,rice_various,raw_price,2018-04-01,2023-05-01,62
+Kalutara,gid_65900000799600000,rice_various,raw_price,2024-08-01,2024-08-01,1
+Kalutara,gid_65900000799600000,rice_various,raw_price,2025-10-01,2026-11-01,14
+Kalutara,gid_65900000799600000,wheat_flour,raw_price,2007-01-01,2014-12-01,96
+Kalutara,gid_65900000799600000,wheat_flour,raw_price,2016-01-01,2016-01-01,1
+Kalutara,gid_65900000799600000,wheat_flour,raw_price,2016-09-01,2017-03-01,7
+Kalutara,gid_65900000799600000,wheat_flour,raw_price,2017-05-01,2017-05-01,1
+Kalutara,gid_65900000799600000,wheat_flour,raw_price,2018-01-01,2026-11-01,107
+Kalutara,gid_65900000799600000,rice_fao,raw_price,2007-01-01,2026-11-01,239
+Kandy,gid_72900000805900000,rice_various,raw_price,2007-01-01,2014-12-01,96
+Kandy,gid_72900000805900000,rice_various,raw_price,2016-01-01,2016-01-01,1
+Kandy,gid_72900000805900000,rice_various,raw_price,2017-02-01,2017-03-01,2
+Kandy,gid_72900000805900000,rice_various,raw_price,2018-01-01,2018-02-01,2
+Kandy,gid_72900000805900000,rice_various,raw_price,2018-04-01,2023-05-01,62
+Kandy,gid_72900000805900000,rice_various,raw_price,2025-10-01,2026-11-01,14
+Kandy,gid_72900000805900000,wheat_flour,raw_price,2007-01-01,2014-12-01,96
+Kandy,gid_72900000805900000,wheat_flour,raw_price,2016-01-01,2016-01-01,1
+Kandy,gid_72900000805900000,wheat_flour,raw_price,2016-09-01,2017-03-01,7
+Kandy,gid_72900000805900000,wheat_flour,raw_price,2017-05-01,2017-05-01,1
+Kandy,gid_72900000805900000,wheat_flour,raw_price,2018-01-01,2026-11-01,107
+Kandy,gid_72900000805900000,rice_fao,raw_price,2007-01-01,2026-11-01,239
+Kegalle,gid_72500000803400000,rice_various,raw_price,2007-01-01,2016-01-01,109
+Kegalle,gid_72500000803400000,rice_various,raw_price,2017-02-01,2017-03-01,2
+Kegalle,gid_72500000803400000,rice_various,raw_price,2018-01-01,2018-02-01,2
+Kegalle,gid_72500000803400000,rice_various,raw_price,2018-04-01,2023-05-01,62
+Kegalle,gid_72500000803400000,rice_various,raw_price,2025-10-01,2026-11-01,14
+Kegalle,gid_72500000803400000,wheat_flour,raw_price,2007-01-01,2016-01-01,109
+Kegalle,gid_72500000803400000,wheat_flour,raw_price,2016-09-01,2017-03-01,7
+Kegalle,gid_72500000803400000,wheat_flour,raw_price,2017-05-01,2017-05-01,1
+Kegalle,gid_72500000803400000,wheat_flour,raw_price,2018-01-01,2026-11-01,107
+Kegalle,gid_72500000803400000,rice_fao,raw_price,2007-01-01,2026-11-01,239
+Keppetipola (DEC},gid_69100000809100000,rice_various,raw_price,2007-01-01,2023-05-01,197
+Keppetipola (DEC},gid_69100000809100000,rice_various,raw_price,2025-10-01,2026-11-01,14
+Keppetipola (DEC},gid_69100000809100000,wheat_flour,raw_price,2007-01-01,2026-11-01,239
+Keppetipola (DEC},gid_69100000809100000,rice_fao,raw_price,2007-01-01,2026-11-01,239
+Kilinochchi,gid_94000000804000000,rice_various,raw_price,2007-12-01,2007-12-01,1
+Kilinochchi,gid_94000000804000000,rice_various,raw_price,2008-09-01,2010-12-01,28
+Kilinochchi,gid_94000000804000000,rice_various,raw_price,2012-08-01,2014-12-01,29
+Kilinochchi,gid_94000000804000000,rice_various,raw_price,2016-01-01,2016-01-01,1
+Kilinochchi,gid_94000000804000000,rice_various,raw_price,2017-02-01,2017-03-01,2
+Kilinochchi,gid_94000000804000000,rice_various,raw_price,2017-10-01,2017-11-01,2
+Kilinochchi,gid_94000000804000000,rice_various,raw_price,2018-01-01,2023-05-01,65
+Kilinochchi,gid_94000000804000000,rice_various,raw_price,2025-07-01,2025-08-01,2
+Kilinochchi,gid_94000000804000000,rice_various,raw_price,2025-10-01,2026-11-01,14
+Kilinochchi,gid_94000000804000000,wheat_flour,raw_price,2007-12-01,2007-12-01,1
+Kilinochchi,gid_94000000804000000,wheat_flour,raw_price,2008-09-01,2010-12-01,28
+Kilinochchi,gid_94000000804000000,wheat_flour,raw_price,2012-08-01,2014-12-01,29
+Kilinochchi,gid_94000000804000000,wheat_flour,raw_price,2016-01-01,2016-01-01,1
+Kilinochchi,gid_94000000804000000,wheat_flour,raw_price,2016-09-01,2017-03-01,7
+Kilinochchi,gid_94000000804000000,wheat_flour,raw_price,2017-05-01,2017-05-01,1
+Kilinochchi,gid_94000000804000000,wheat_flour,raw_price,2018-01-01,2026-11-01,107
+Kilinochchi,gid_94000000804000000,rice_fao,raw_price,2007-01-01,2026-11-01,239
+Kurunegala,gid_74800000803200000,rice_various,raw_price,2007-01-01,2015-06-01,102
+Kurunegala,gid_74800000803200000,rice_various,raw_price,2016-01-01,2016-01-01,1
+Kurunegala,gid_74800000803200000,rice_various,raw_price,2016-11-01,2017-04-01,6
+Kurunegala,gid_74800000803200000,rice_various,raw_price,2017-12-01,2018-02-01,3
+Kurunegala,gid_74800000803200000,rice_various,raw_price,2018-04-01,2023-05-01,62
+Kurunegala,gid_74800000803200000,rice_various,raw_price,2024-07-01,2024-08-01,2
+Kurunegala,gid_74800000803200000,rice_various,raw_price,2025-10-01,2026-11-01,14
+Kurunegala,gid_74800000803200000,wheat_flour,raw_price,2007-01-01,2014-12-01,96
+Kurunegala,gid_74800000803200000,wheat_flour,raw_price,2016-01-01,2016-01-01,1
+Kurunegala,gid_74800000803200000,wheat_flour,raw_price,2016-09-01,2017-03-01,7
+Kurunegala,gid_74800000803200000,wheat_flour,raw_price,2017-05-01,2017-05-01,1
+Kurunegala,gid_74800000803200000,wheat_flour,raw_price,2018-01-01,2026-11-01,107
+Kurunegala,gid_74800000803200000,rice_fao,raw_price,2007-01-01,2026-11-01,239
+Mannar,gid_89800000799000000,rice_various,raw_price,2007-12-01,2007-12-01,1
+Mannar,gid_89800000799000000,rice_various,raw_price,2008-08-01,2009-04-01,9
+Mannar,gid_89800000799000000,rice_various,raw_price,2009-11-01,2010-04-01,6
+Mannar,gid_89800000799000000,rice_various,raw_price,2012-08-01,2015-03-01,32
+Mannar,gid_89800000799000000,rice_various,raw_price,2016-01-01,2016-01-01,1
+Mannar,gid_89800000799000000,rice_various,raw_price,2017-02-01,2017-03-01,2
+Mannar,gid_89800000799000000,rice_various,raw_price,2018-01-01,2018-02-01,2
+Mannar,gid_89800000799000000,rice_various,raw_price,2018-04-01,2023-05-01,62
+Mannar,gid_89800000799000000,rice_various,raw_price,2025-02-01,2025-05-01,4
+Mannar,gid_89800000799000000,rice_various,raw_price,2025-10-01,2026-11-01,14
+Mannar,gid_89800000799000000,wheat_flour,raw_price,2007-12-01,2007-12-01,1
+Mannar,gid_89800000799000000,wheat_flour,raw_price,2008-08-01,2009-05-01,10
+Mannar,gid_89800000799000000,wheat_flour,raw_price,2009-11-01,2010-04-01,6
+Mannar,gid_89800000799000000,wheat_flour,raw_price,2012-08-01,2014-12-01,29
+Mannar,gid_89800000799000000,wheat_flour,raw_price,2016-01-01,2016-01-01,1
+Mannar,gid_89800000799000000,wheat_flour,raw_price,2016-09-01,2017-03-01,7
+Mannar,gid_89800000799000000,wheat_flour,raw_price,2017-05-01,2017-05-01,1
+Mannar,gid_89800000799000000,wheat_flour,raw_price,2018-01-01,2026-11-01,107
+Mannar,gid_89800000799000000,rice_fao,raw_price,2007-01-01,2026-11-01,239
+Matale,gid_74700000806200000,rice_various,raw_price,2007-01-01,2014-12-01,96
+Matale,gid_74700000806200000,rice_various,raw_price,2016-01-01,2016-01-01,1
+Matale,gid_74700000806200000,rice_various,raw_price,2017-02-01,2017-03-01,2
+Matale,gid_74700000806200000,rice_various,raw_price,2017-12-01,2018-02-01,3
+Matale,gid_74700000806200000,rice_various,raw_price,2018-04-01,2023-05-01,62
+Matale,gid_74700000806200000,rice_various,raw_price,2025-10-01,2026-11-01,14
+Matale,gid_74700000806200000,wheat_flour,raw_price,2007-01-01,2014-12-01,96
+Matale,gid_74700000806200000,wheat_flour,raw_price,2016-01-01,2016-01-01,1
+Matale,gid_74700000806200000,wheat_flour,raw_price,2016-09-01,2017-03-01,7
+Matale,gid_74700000806200000,wheat_flour,raw_price,2017-05-01,2017-05-01,1
+Matale,gid_74700000806200000,wheat_flour,raw_price,2018-01-01,2026-11-01,107
+Matale,gid_74700000806200000,rice_fao,raw_price,2007-01-01,2026-11-01,239
+Matara,gid_59500000805200000,rice_various,raw_price,2007-01-01,2014-12-01,96
+Matara,gid_59500000805200000,rice_various,raw_price,2016-01-01,2016-01-01,1
+Matara,gid_59500000805200000,rice_various,raw_price,2017-02-01,2017-06-01,5
+Matara,gid_59500000805200000,rice_various,raw_price,2017-08-01,2017-08-01,1
+Matara,gid_59500000805200000,rice_various,raw_price,2017-10-01,2017-11-01,2
+Matara,gid_59500000805200000,rice_various,raw_price,2018-01-01,2023-05-01,65
+Matara,gid_59500000805200000,rice_various,raw_price,2025-10-01,2026-11-01,14
+Matara,gid_59500000805200000,wheat_flour,raw_price,2007-01-01,2014-12-01,96
+Matara,gid_59500000805200000,wheat_flour,raw_price,2016-01-01,2016-01-01,1
+Matara,gid_59500000805200000,wheat_flour,raw_price,2016-09-01,2017-03-01,7
+Matara,gid_59500000805200000,wheat_flour,raw_price,2017-05-01,2017-05-01,1
+Matara,gid_59500000805200000,wheat_flour,raw_price,2018-01-01,2026-11-01,107
+Matara,gid_59500000805200000,rice_fao,raw_price,2007-01-01,2026-11-01,239
+Meegoda(DEC),gid_68400000800500000,rice_various,raw_price,2007-01-01,2023-05-01,197
+Meegoda(DEC),gid_68400000800500000,rice_various,raw_price,2023-09-01,2023-09-01,1
+Meegoda(DEC),gid_68400000800500000,rice_various,raw_price,2025-08-01,2025-08-01,1
+Meegoda(DEC),gid_68400000800500000,rice_various,raw_price,2025-10-01,2026-11-01,14
+Meegoda(DEC),gid_68400000800500000,wheat_flour,raw_price,2007-01-01,2026-11-01,239
+Meegoda(DEC),gid_68400000800500000,rice_fao,raw_price,2007-01-01,2026-11-01,239
+Monaragala,gid_68700000812300000,rice_various,raw_price,2007-01-01,2014-12-01,96
+Monaragala,gid_68700000812300000,rice_various,raw_price,2016-01-01,2016-01-01,1
+Monaragala,gid_68700000812300000,rice_various,raw_price,2017-02-01,2017-03-01,2
+Monaragala,gid_68700000812300000,rice_various,raw_price,2018-01-01,2018-02-01,2
+Monaragala,gid_68700000812300000,rice_various,raw_price,2018-04-01,2023-05-01,62
+Monaragala,gid_68700000812300000,rice_various,raw_price,2025-10-01,2026-11-01,14
+Monaragala,gid_68700000812300000,wheat_flour,raw_price,2007-01-01,2014-12-01,96
+Monaragala,gid_68700000812300000,wheat_flour,raw_price,2016-01-01,2016-01-01,1
+Monaragala,gid_68700000812300000,wheat_flour,raw_price,2016-09-01,2017-03-01,7
+Monaragala,gid_68700000812300000,wheat_flour,raw_price,2017-05-01,2017-05-01,1
+Monaragala,gid_68700000812300000,wheat_flour,raw_price,2018-01-01,2026-11-01,107
+Monaragala,gid_68700000812300000,rice_fao,raw_price,2007-01-01,2026-11-01,239
+Mulaitivu,gid_92700000808100000,rice_various,raw_price,2007-12-01,2007-12-01,1
+Mulaitivu,gid_92700000808100000,rice_various,raw_price,2008-02-01,2008-02-01,1
+Mulaitivu,gid_92700000808100000,rice_various,raw_price,2008-09-01,2011-01-01,29
+Mulaitivu,gid_92700000808100000,rice_various,raw_price,2012-08-01,2014-12-01,29
+Mulaitivu,gid_92700000808100000,rice_various,raw_price,2016-01-01,2016-01-01,1
+Mulaitivu,gid_92700000808100000,rice_various,raw_price,2016-09-01,2017-03-01,7
+Mulaitivu,gid_92700000808100000,rice_various,raw_price,2017-10-01,2017-11-01,2
+Mulaitivu,gid_92700000808100000,rice_various,raw_price,2018-01-01,2026-11-01,107
+Mulaitivu,gid_92700000808100000,wheat_flour,raw_price,2007-12-01,2007-12-01,1
+Mulaitivu,gid_92700000808100000,wheat_flour,raw_price,2008-02-01,2008-02-01,1
+Mulaitivu,gid_92700000808100000,wheat_flour,raw_price,2008-09-01,2010-03-01,19
+Mulaitivu,gid_92700000808100000,wheat_flour,raw_price,2010-11-01,2010-12-01,2
+Mulaitivu,gid_92700000808100000,wheat_flour,raw_price,2012-08-01,2014-12-01,29
+Mulaitivu,gid_92700000808100000,wheat_flour,raw_price,2016-01-01,2016-01-01,1
+Mulaitivu,gid_92700000808100000,wheat_flour,raw_price,2016-09-01,2017-03-01,7
+Mulaitivu,gid_92700000808100000,wheat_flour,raw_price,2017-05-01,2017-05-01,1
+Mulaitivu,gid_92700000808100000,wheat_flour,raw_price,2018-01-01,2026-11-01,107
+Mulaitivu,gid_92700000808100000,rice_fao,raw_price,2007-01-01,2026-11-01,239
+Mullativu,gid_93200000807000000,rice_various,raw_price,2007-01-01,2023-05-01,197
+Mullativu,gid_93200000807000000,rice_various,raw_price,2023-10-01,2024-04-01,7
+Mullativu,gid_93200000807000000,rice_various,raw_price,2025-10-01,2026-11-01,14
+Mullativu,gid_93200000807000000,wheat_flour,raw_price,2007-01-01,2026-11-01,239
+Mullativu,gid_93200000807000000,rice_fao,raw_price,2007-01-01,2026-11-01,239
+Nikaweratiya,gid_77500000801200000,rice_various,raw_price,2007-01-01,2023-05-01,197
+Nikaweratiya,gid_77500000801200000,rice_various,raw_price,2024-06-01,2024-06-01,1
+Nikaweratiya,gid_77500000801200000,rice_various,raw_price,2025-01-01,2025-02-01,2
+Nikaweratiya,gid_77500000801200000,rice_various,raw_price,2025-10-01,2026-11-01,14
+Nikaweratiya,gid_77500000801200000,wheat_flour,raw_price,2007-01-01,2026-11-01,239
+Nikaweratiya,gid_77500000801200000,rice_fao,raw_price,2007-01-01,2026-11-01,239
+Nuwara Eliya,gid_69500000807500000,rice_various,raw_price,2007-01-01,2014-12-01,96
+Nuwara Eliya,gid_69500000807500000,rice_various,raw_price,2016-01-01,2016-01-01,1
+Nuwara Eliya,gid_69500000807500000,rice_various,raw_price,2017-02-01,2017-03-01,2
+Nuwara Eliya,gid_69500000807500000,rice_various,raw_price,2018-01-01,2018-02-01,2
+Nuwara Eliya,gid_69500000807500000,rice_various,raw_price,2018-04-01,2023-05-01,62
+Nuwara Eliya,gid_69500000807500000,rice_various,raw_price,2025-10-01,2026-11-01,14
+Nuwara Eliya,gid_69500000807500000,wheat_flour,raw_price,2007-01-01,2014-12-01,96
+Nuwara Eliya,gid_69500000807500000,wheat_flour,raw_price,2016-01-01,2016-01-01,1
+Nuwara Eliya,gid_69500000807500000,wheat_flour,raw_price,2016-09-01,2017-03-01,7
+Nuwara Eliya,gid_69500000807500000,wheat_flour,raw_price,2017-05-01,2017-05-01,1
+Nuwara Eliya,gid_69500000807500000,wheat_flour,raw_price,2018-01-01,2026-11-01,107
+Nuwara Eliya,gid_69500000807500000,rice_fao,raw_price,2007-01-01,2026-11-01,239
+Polonnaruwa,gid_79300000810100000,rice_various,raw_price,2007-01-01,2015-01-01,97
+Polonnaruwa,gid_79300000810100000,rice_various,raw_price,2016-01-01,2016-01-01,1
+Polonnaruwa,gid_79300000810100000,rice_various,raw_price,2017-02-01,2017-03-01,2
+Polonnaruwa,gid_79300000810100000,rice_various,raw_price,2018-01-01,2018-02-01,2
+Polonnaruwa,gid_79300000810100000,rice_various,raw_price,2018-04-01,2023-05-01,62
+Polonnaruwa,gid_79300000810100000,rice_various,raw_price,2024-06-01,2024-07-01,2
+Polonnaruwa,gid_79300000810100000,rice_various,raw_price,2025-10-01,2026-11-01,14
+Polonnaruwa,gid_79300000810100000,wheat_flour,raw_price,2007-01-01,2014-12-01,96
+Polonnaruwa,gid_79300000810100000,wheat_flour,raw_price,2016-01-01,2016-01-01,1
+Polonnaruwa,gid_79300000810100000,wheat_flour,raw_price,2016-09-01,2017-03-01,7
+Polonnaruwa,gid_79300000810100000,wheat_flour,raw_price,2017-05-01,2017-05-01,1
+Polonnaruwa,gid_79300000810100000,wheat_flour,raw_price,2018-01-01,2026-11-01,107
+Polonnaruwa,gid_79300000810100000,rice_fao,raw_price,2007-01-01,2026-11-01,239
+Puttalam,gid_80400000798400000,rice_various,raw_price,2007-01-01,2014-12-01,96
+Puttalam,gid_80400000798400000,rice_various,raw_price,2016-01-01,2016-01-01,1
+Puttalam,gid_80400000798400000,rice_various,raw_price,2017-02-01,2017-03-01,2
+Puttalam,gid_80400000798400000,rice_various,raw_price,2018-01-01,2023-05-01,65
+Puttalam,gid_80400000798400000,rice_various,raw_price,2025-08-01,2025-08-01,1
+Puttalam,gid_80400000798400000,rice_various,raw_price,2025-10-01,2026-11-01,14
+Puttalam,gid_80400000798400000,wheat_flour,raw_price,2007-01-01,2014-12-01,96
+Puttalam,gid_80400000798400000,wheat_flour,raw_price,2016-01-01,2016-01-01,1
+Puttalam,gid_80400000798400000,wheat_flour,raw_price,2016-09-01,2017-03-01,7
+Puttalam,gid_80400000798400000,wheat_flour,raw_price,2017-05-01,2017-05-01,1
+Puttalam,gid_80400000798400000,wheat_flour,raw_price,2018-01-01,2026-11-01,107
+Puttalam,gid_80400000798400000,rice_fao,raw_price,2007-01-01,2026-11-01,239
+Rathnapura,gid_67200000803400000,rice_various,raw_price,2007-01-01,2014-12-01,96
+Rathnapura,gid_67200000803400000,rice_various,raw_price,2016-01-01,2016-01-01,1
+Rathnapura,gid_67200000803400000,rice_various,raw_price,2016-12-01,2016-12-01,1
+Rathnapura,gid_67200000803400000,rice_various,raw_price,2017-02-01,2017-04-01,3
+Rathnapura,gid_67200000803400000,rice_various,raw_price,2018-01-01,2018-02-01,2
+Rathnapura,gid_67200000803400000,rice_various,raw_price,2018-04-01,2023-05-01,62
+Rathnapura,gid_67200000803400000,rice_various,raw_price,2023-11-01,2023-12-01,2
+Rathnapura,gid_67200000803400000,rice_various,raw_price,2025-10-01,2026-11-01,14
+Rathnapura,gid_67200000803400000,wheat_flour,raw_price,2007-01-01,2014-12-01,96
+Rathnapura,gid_67200000803400000,wheat_flour,raw_price,2016-01-01,2016-01-01,1
+Rathnapura,gid_67200000803400000,wheat_flour,raw_price,2016-09-01,2017-03-01,7
+Rathnapura,gid_67200000803400000,wheat_flour,raw_price,2017-05-01,2017-05-01,1
+Rathnapura,gid_67200000803400000,wheat_flour,raw_price,2018-01-01,2026-11-01,107
+Rathnapura,gid_67200000803400000,rice_fao,raw_price,2007-01-01,2026-11-01,239
+Thambuttegama,gid_81600000803000000,rice_various,raw_price,2007-01-01,2023-05-01,197
+Thambuttegama,gid_81600000803000000,rice_various,raw_price,2024-06-01,2024-06-01,1
+Thambuttegama,gid_81600000803000000,rice_various,raw_price,2025-10-01,2026-11-01,14
+Thambuttegama,gid_81600000803000000,wheat_flour,raw_price,2007-01-01,2026-11-01,239
+Thambuttegama,gid_81600000803000000,rice_fao,raw_price,2007-01-01,2026-11-01,239
+Tissamaharama,gid_62800000812900000,rice_various,raw_price,2007-01-01,2023-09-01,201
+Tissamaharama,gid_62800000812900000,rice_various,raw_price,2024-06-01,2024-08-01,3
+Tissamaharama,gid_62800000812900000,rice_various,raw_price,2025-04-01,2025-05-01,2
+Tissamaharama,gid_62800000812900000,rice_various,raw_price,2025-10-01,2026-11-01,14
+Tissamaharama,gid_62800000812900000,wheat_flour,raw_price,2007-01-01,2026-11-01,239
+Tissamaharama,gid_62800000812900000,rice_fao,raw_price,2007-01-01,2026-11-01,239
+Trincomalee,gid_85700000812300000,rice_various,raw_price,2007-12-01,2007-12-01,1
+Trincomalee,gid_85700000812300000,rice_various,raw_price,2008-09-01,2008-12-01,4
+Trincomalee,gid_85700000812300000,rice_various,raw_price,2012-08-01,2014-12-01,29
+Trincomalee,gid_85700000812300000,rice_various,raw_price,2016-01-01,2016-01-01,1
+Trincomalee,gid_85700000812300000,rice_various,raw_price,2017-02-01,2017-03-01,2
+Trincomalee,gid_85700000812300000,rice_various,raw_price,2018-01-01,2018-02-01,2
+Trincomalee,gid_85700000812300000,rice_various,raw_price,2018-04-01,2023-05-01,62
+Trincomalee,gid_85700000812300000,rice_various,raw_price,2025-10-01,2026-11-01,14
+Trincomalee,gid_85700000812300000,wheat_flour,raw_price,2007-12-01,2007-12-01,1
+Trincomalee,gid_85700000812300000,wheat_flour,raw_price,2008-09-01,2008-12-01,4
+Trincomalee,gid_85700000812300000,wheat_flour,raw_price,2012-08-01,2014-12-01,29
+Trincomalee,gid_85700000812300000,wheat_flour,raw_price,2016-01-01,2016-01-01,1
+Trincomalee,gid_85700000812300000,wheat_flour,raw_price,2016-09-01,2017-03-01,7
+Trincomalee,gid_85700000812300000,wheat_flour,raw_price,2017-05-01,2017-05-01,1
+Trincomalee,gid_85700000812300000,wheat_flour,raw_price,2018-01-01,2026-11-01,107
+Trincomalee,gid_85700000812300000,rice_fao,raw_price,2007-01-01,2026-11-01,239
+Vavuniya,gid_87500000805000000,rice_various,raw_price,2007-12-01,2007-12-01,1
+Vavuniya,gid_87500000805000000,rice_various,raw_price,2008-08-01,2008-12-01,5
+Vavuniya,gid_87500000805000000,rice_various,raw_price,2012-08-01,2014-12-01,29
+Vavuniya,gid_87500000805000000,rice_various,raw_price,2015-11-01,2016-01-01,3
+Vavuniya,gid_87500000805000000,rice_various,raw_price,2017-02-01,2017-06-01,5
+Vavuniya,gid_87500000805000000,rice_various,raw_price,2018-01-01,2018-02-01,2
+Vavuniya,gid_87500000805000000,rice_various,raw_price,2018-04-01,2023-05-01,62
+Vavuniya,gid_87500000805000000,rice_various,raw_price,2025-10-01,2026-11-01,14
+Vavuniya,gid_87500000805000000,wheat_flour,raw_price,2007-12-01,2007-12-01,1
+Vavuniya,gid_87500000805000000,wheat_flour,raw_price,2008-08-01,2008-12-01,5
+Vavuniya,gid_87500000805000000,wheat_flour,raw_price,2012-08-01,2014-12-01,29
+Vavuniya,gid_87500000805000000,wheat_flour,raw_price,2016-01-01,2016-01-01,1
+Vavuniya,gid_87500000805000000,wheat_flour,raw_price,2016-09-01,2017-03-01,7
+Vavuniya,gid_87500000805000000,wheat_flour,raw_price,2017-05-01,2017-05-01,1
+Vavuniya,gid_87500000805000000,wheat_flour,raw_price,2018-01-01,2026-11-01,107
+Vavuniya,gid_87500000805000000,rice_fao,raw_price,2007-01-01,2026-11-01,239

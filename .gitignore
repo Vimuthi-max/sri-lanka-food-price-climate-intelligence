@@ -38,3 +38,8 @@ phase_01/data/processed/*
 # Operating system files
 .DS_Store
 Thumbs.db
+
+# Personal local notes
+*.docx
+~$*
+docs note/
