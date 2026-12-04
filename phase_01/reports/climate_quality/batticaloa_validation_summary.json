@@ -1,0 +1,40 @@
+{
+    "location": "Batticaloa",
+    "source_file": "D:\\NASA_POWER\\phase_01\\data\\processed\\batticaloa_processed_20070101_20261130.csv",
+    "original_rows": 7274,
+    "original_columns": [
+        "date",
+        "location",
+        "latitude",
+        "longitude",
+        "T2M",
+        "T2M_MAX",
+        "T2M_MIN",
+        "PRECTOTCORR",
+        "RH2M"
+    ],
+    "date_column": "date",
+    "parameter_columns": {
+        "T2M": "T2M",
+        "T2M_MAX": "T2M_MAX",
+        "T2M_MIN": "T2M_MIN",
+        "PRECTOTCORR": "PRECTOTCORR",
+        "RH2M": "RH2M"
+    },
+    "quality_summary": {
+        "location": "Batticaloa",
+        "total_input_rows": 7274,
+        "invalid_date_rows": 0,
+        "outside_expected_period_rows": 0,
+        "duplicate_date_rows": 0,
+        "duplicate_unique_dates": 0,
+        "expected_calendar_days": 7274,
+        "unique_observed_dates": 7274,
+        "missing_calendar_dates": 0,
+        "date_coverage_percent": 100.0,
+        "temperature_relationship_issues": 0
+    },
+    "duplicate_dates": [],
+    "monthly_completeness_threshold": 0.9,
+    "generated_at_utc": "2026-12-03T14:49:59.735064+00:00"
+}

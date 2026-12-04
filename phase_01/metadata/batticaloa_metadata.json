@@ -12,7 +12,7 @@
   ],
   "request": {
     "start_date": "20070101",
-    "end_date": "20261101",
+    "end_date": "20261130",
     "parameters": [
       "T2M",
       "T2M_MAX",
@@ -25,11 +25,11 @@
   },
   "actual_date_range": {
     "start": "2007-01-01",
-    "end": "2026-11-01"
+    "end": "2026-11-30"
   },
   "data_quality": {
-    "total_records": 7245,
-    "expected_calendar_days": 7245,
+    "total_records": 7274,
+    "expected_calendar_days": 7274,
     "missing_dates": 0,
     "duplicate_records": 0,
     "missing_values": {
@@ -67,12 +67,13 @@
       },
       "sources": [
         "MERRA2",
+        "GEOSIT",
         "POWER"
       ],
       "fill_value": -999.0,
       "time_standard": "UTC",
       "start": "20070101",
-      "end": "20261101"
+      "end": "20261130"
     },
     "parameters": {
       "T2M": {
@@ -98,5 +99,5 @@
     },
     "messages": []
   },
-  "extracted_at_utc": "2026-12-03T02:41:39.445871+00:00"
+  "extracted_at_utc": "2026-12-03T14:49:58.334790+00:00"
 }

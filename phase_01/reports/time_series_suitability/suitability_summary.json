@@ -1,0 +1,143 @@
+{
+    "assessment": "Commodity Time-Series Suitability",
+    "market": "Colombo City",
+    "frequency": "Monthly",
+    "total_months": 239,
+    "start_month": "2007-01-01",
+    "end_month": "2026-11-01",
+    "commodity_series": [
+        {
+            "column": "rice_fao_observed",
+            "commodity": "Rice FAO",
+            "series_type": "Observed",
+            "total_months": 239,
+            "available_records": 238,
+            "missing_records": 1,
+            "coverage_percent": 99.58,
+            "longest_continuous_run_months": 238,
+            "number_of_continuous_segments": 1,
+            "longest_missing_gap_months": 1,
+            "longest_gap_start": "2026-11-01",
+            "longest_gap_end": "2026-11-01",
+            "first_available_month": "2007-01-01",
+            "last_available_month": "2026-10-01"
+        },
+        {
+            "column": "rice_various_observed",
+            "commodity": "Rice Various",
+            "series_type": "Observed",
+            "total_months": 239,
+            "available_records": 214,
+            "missing_records": 25,
+            "coverage_percent": 89.54,
+            "longest_continuous_run_months": 186,
+            "number_of_continuous_segments": 2,
+            "longest_missing_gap_months": 14,
+            "longest_gap_start": "2025-10-01",
+            "longest_gap_end": "2026-11-01",
+            "first_available_month": "2007-01-01",
+            "last_available_month": "2025-09-01"
+        },
+        {
+            "column": "wheat_flour_observed",
+            "commodity": "Wheat Flour",
+            "series_type": "Observed",
+            "total_months": 239,
+            "available_records": 238,
+            "missing_records": 1,
+            "coverage_percent": 99.58,
+            "longest_continuous_run_months": 238,
+            "number_of_continuous_segments": 1,
+            "longest_missing_gap_months": 1,
+            "longest_gap_start": "2026-11-01",
+            "longest_gap_end": "2026-11-01",
+            "first_available_month": "2007-01-01",
+            "last_available_month": "2026-10-01"
+        },
+        {
+            "column": "rice_fao_closing_estimate",
+            "commodity": "Rice FAO",
+            "series_type": "Closing Estimate",
+            "total_months": 239,
+            "available_records": 239,
+            "missing_records": 0,
+            "coverage_percent": 100.0,
+            "longest_continuous_run_months": 239,
+            "number_of_continuous_segments": 1,
+            "longest_missing_gap_months": 0,
+            "longest_gap_start": NaN,
+            "longest_gap_end": NaN,
+            "first_available_month": "2007-01-01",
+            "last_available_month": "2026-11-01"
+        },
+        {
+            "column": "rice_various_closing_estimate",
+            "commodity": "Rice Various",
+            "series_type": "Closing Estimate",
+            "total_months": 239,
+            "available_records": 239,
+            "missing_records": 0,
+            "coverage_percent": 100.0,
+            "longest_continuous_run_months": 239,
+            "number_of_continuous_segments": 1,
+            "longest_missing_gap_months": 0,
+            "longest_gap_start": NaN,
+            "longest_gap_end": NaN,
+            "first_available_month": "2007-01-01",
+            "last_available_month": "2026-11-01"
+        },
+        {
+            "column": "wheat_flour_closing_estimate",
+            "commodity": "Wheat Flour",
+            "series_type": "Closing Estimate",
+            "total_months": 239,
+            "available_records": 239,
+            "missing_records": 0,
+            "coverage_percent": 100.0,
+            "longest_continuous_run_months": 239,
+            "number_of_continuous_segments": 1,
+            "longest_missing_gap_months": 0,
+            "longest_gap_start": NaN,
+            "longest_gap_end": NaN,
+            "first_available_month": "2007-01-01",
+            "last_available_month": "2026-11-01"
+        }
+    ],
+    "climate_parameters": [
+        {
+            "parameter": "T2M",
+            "available_months": 239,
+            "missing_months": 0,
+            "coverage_percent": 100.0
+        },
+        {
+            "parameter": "T2M_MAX",
+            "available_months": 239,
+            "missing_months": 0,
+            "coverage_percent": 100.0
+        },
+        {
+            "parameter": "T2M_MIN",
+            "available_months": 239,
+            "missing_months": 0,
+            "coverage_percent": 100.0
+        },
+        {
+            "parameter": "PRECTOTCORR",
+            "available_months": 239,
+            "missing_months": 0,
+            "coverage_percent": 100.0
+        },
+        {
+            "parameter": "RH2M",
+            "available_months": 239,
+            "missing_months": 0,
+            "coverage_percent": 100.0
+        }
+    ],
+    "method": {
+        "missing_values_imputed": false,
+        "observed_prices_separated_from_estimates": true,
+        "automatic_suitability_threshold": false
+    }
+}

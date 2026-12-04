@@ -1,0 +1,5 @@
+location,date,parameter,value,flag_reason
+Colombo,2016-05-15,PRECTOTCORR,103.99,precipitation_over_100mm_review
+Colombo,2025-10-20,PRECTOTCORR,120.48,precipitation_over_100mm_review
+Colombo,2025-11-27,PRECTOTCORR,114.82,precipitation_over_100mm_review
+Colombo,2026-11-09,PRECTOTCORR,143.23,precipitation_over_100mm_review

@@ -1,0 +1,14 @@
+location,date,parameter,value,flag_reason
+Batticaloa,2011-01-08,PRECTOTCORR,104.14,precipitation_over_100mm_review
+Batticaloa,2011-01-09,PRECTOTCORR,158.75,precipitation_over_100mm_review
+Batticaloa,2011-02-02,PRECTOTCORR,104.47,precipitation_over_100mm_review
+Batticaloa,2012-12-17,PRECTOTCORR,108.0,precipitation_over_100mm_review
+Batticaloa,2015-10-25,PRECTOTCORR,118.03,precipitation_over_100mm_review
+Batticaloa,2016-05-15,PRECTOTCORR,332.81,precipitation_over_100mm_review
+Batticaloa,2021-10-28,PRECTOTCORR,146.98,precipitation_over_100mm_review
+Batticaloa,2021-11-09,PRECTOTCORR,232.95,precipitation_over_100mm_review
+Batticaloa,2023-10-06,PRECTOTCORR,120.09,precipitation_over_100mm_review
+Batticaloa,2024-12-30,PRECTOTCORR,161.72,precipitation_over_100mm_review
+Batticaloa,2025-11-27,PRECTOTCORR,171.01,precipitation_over_100mm_review
+Batticaloa,2026-10-21,PRECTOTCORR,105.03,precipitation_over_100mm_review
+Batticaloa,2026-11-14,PRECTOTCORR,149.37,precipitation_over_100mm_review

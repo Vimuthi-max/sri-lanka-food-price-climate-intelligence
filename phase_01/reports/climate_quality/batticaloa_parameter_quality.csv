@@ -1,0 +1,6 @@
+location,parameter,present_in_file,unit,missing_values,valid_values,below_physical_limit,above_physical_limit,extreme_precipitation_days_over_100mm
+Batticaloa,T2M,True,deg C,0,7274,0,0,0
+Batticaloa,T2M_MAX,True,deg C,0,7274,0,0,0
+Batticaloa,T2M_MIN,True,deg C,0,7274,0,0,0
+Batticaloa,PRECTOTCORR,True,mm/day,0,7274,0,0,13
+Batticaloa,RH2M,True,%,0,7274,0,0,0
