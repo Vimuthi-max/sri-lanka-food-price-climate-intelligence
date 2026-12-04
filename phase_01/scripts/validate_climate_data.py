@@ -1,4 +1,4 @@
-﻿"""
+"""
 NASA POWER Climate Data Quality Validation
 Project: Sri Lanka Food Price Volatility & Climate Intelligence
 
@@ -278,7 +278,7 @@ def load_climate_data(location: str, file_path: Path) -> tuple[pd.DataFrame, dic
 
     metadata = {
         "location": location.title(),
-        "source_file": str(file_path),
+        "source_file": str(file_path.relative_to(PROJECT_ROOT).as_posix()),
         "original_rows": original_rows,
         "original_columns": original_columns,
         "date_column": date_column,

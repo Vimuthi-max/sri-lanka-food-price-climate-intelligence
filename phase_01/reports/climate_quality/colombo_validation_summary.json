@@ -1,6 +1,6 @@
 {
     "location": "Colombo",
-    "source_file": "D:\\NASA_POWER\\phase_01\\data\\processed\\colombo_daily_climate_nasa_power.csv",
+    "source_file": "phase_01/data/processed/colombo_daily_climate_nasa_power.csv",
     "original_rows": 7274,
     "original_columns": [
         "date",
@@ -33,5 +33,5 @@
     },
     "duplicate_dates": [],
     "monthly_completeness_threshold": 0.9,
-    "generated_at_utc": "2026-12-03T14:49:59.450980+00:00"
+    "generated_at_utc": "2026-12-04T02:35:44.069454+00:00"
 }
