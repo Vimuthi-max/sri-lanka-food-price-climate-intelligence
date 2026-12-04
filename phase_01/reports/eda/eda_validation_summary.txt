@@ -1,0 +1,19 @@
+EDA methodology correction validation — 2026-12-04
+
+Python: 3.13.5
+pandas: 2.2.3
+numpy: 2.3.5
+SciPy: 1.17.0
+statsmodels: 0.14.6
+matplotlib: 3.10.8
+
+Full EDA script execution: PASS
+Unit tests: 4/4 PASS
+Output JSON parsing: PASS
+Correlation rows: 105 (3 observed commodity series x 5 climate variables x 7 lags)
+Minimum contiguous paired observations: 180
+Maximum complete pairs excluded outside the longest uninterrupted segment: 27
+Pearson circular-shift BH-FDR discoveries at q < 0.05: 0/105
+Spearman circular-shift BH-FDR discoveries at q < 0.05: 0/105
+Legacy independent moving-block bootstrap p-values: removed
+Old block-bootstrap columns in regenerated correlation table: none

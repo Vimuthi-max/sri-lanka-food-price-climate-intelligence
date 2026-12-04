@@ -1,0 +1,3 @@
+location,total_input_rows,invalid_date_rows,outside_expected_period_rows,duplicate_date_rows,duplicate_unique_dates,expected_calendar_days,unique_observed_dates,missing_calendar_dates,date_coverage_percent,temperature_relationship_issues
+Colombo,7274,0,0,0,0,7274,7274,0,100.0,0
+Batticaloa,7274,0,0,0,0,7274,7274,0,100.0,0

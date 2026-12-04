@@ -1,0 +1,32 @@
+{
+    "dataset": "Colombo Food Price and Climate Monthly Alignment",
+    "rows": 239,
+    "start_month": "2007-01-01",
+    "end_month": "2026-11-01",
+    "duplicate_months": 0,
+    "food_price_observed_records": {
+        "rice_fao_observed": 238,
+        "rice_various_observed": 214,
+        "wheat_flour_observed": 238
+    },
+    "food_price_missing_records": {
+        "rice_fao_observed": 1,
+        "rice_various_observed": 25,
+        "wheat_flour_observed": 1
+    },
+    "closing_estimate_records": {
+        "rice_fao_closing_estimate": 239,
+        "rice_various_closing_estimate": 239,
+        "wheat_flour_closing_estimate": 239
+    },
+    "climate_missing_values": {
+        "T2M": 0,
+        "T2M_MAX": 0,
+        "T2M_MIN": 0,
+        "PRECTOTCORR": 0,
+        "RH2M": 0
+    },
+    "climate_coverage_min": 1.0,
+    "climate_coverage_max": 1.0,
+    "unmatched_climate_months": 0
+}

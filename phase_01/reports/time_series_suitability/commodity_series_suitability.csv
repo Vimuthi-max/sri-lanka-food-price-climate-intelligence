@@ -1,0 +1,7 @@
+column,commodity,series_type,total_months,available_records,missing_records,coverage_percent,longest_continuous_run_months,number_of_continuous_segments,longest_missing_gap_months,longest_gap_start,longest_gap_end,first_available_month,last_available_month
+rice_fao_observed,Rice FAO,Observed,239,238,1,99.58,238,1,1,2026-11-01,2026-11-01,2007-01-01,2026-10-01
+rice_various_observed,Rice Various,Observed,239,214,25,89.54,186,2,14,2025-10-01,2026-11-01,2007-01-01,2025-09-01
+wheat_flour_observed,Wheat Flour,Observed,239,238,1,99.58,238,1,1,2026-11-01,2026-11-01,2007-01-01,2026-10-01
+rice_fao_closing_estimate,Rice FAO,Closing Estimate,239,239,0,100.0,239,1,0,,,2007-01-01,2026-11-01
+rice_various_closing_estimate,Rice Various,Closing Estimate,239,239,0,100.0,239,1,0,,,2007-01-01,2026-11-01
+wheat_flour_closing_estimate,Wheat Flour,Closing Estimate,239,239,0,100.0,239,1,0,,,2007-01-01,2026-11-01

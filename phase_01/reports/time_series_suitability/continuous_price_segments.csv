@@ -1,0 +1,8 @@
+column,start_month,end_month,months
+rice_fao_observed,2007-01-01,2026-10-01,238
+rice_various_observed,2007-01-01,2022-06-01,186
+rice_various_observed,2023-06-01,2025-09-01,28
+wheat_flour_observed,2007-01-01,2026-10-01,238
+rice_fao_closing_estimate,2007-01-01,2026-11-01,239
+rice_various_closing_estimate,2007-01-01,2026-11-01,239
+wheat_flour_closing_estimate,2007-01-01,2026-11-01,239

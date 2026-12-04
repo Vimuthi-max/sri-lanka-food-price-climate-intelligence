@@ -1,0 +1,4 @@
+series,valid_mom_obs,overall_mom_std_pct,mean_abs_mom_pct,median_abs_mom_pct,strict_6m_windows,max_strict_6m_vol_pct,strict_12m_windows,max_strict_12m_vol_pct,pre_2007_2021_std_pct,crisis_2022_12m_std_pct,post_2023_2026_std_pct
+rice_fao_observed,237,4.58,3.0,1.8,232,10.64,226,9.1,4.48,8.9,2.68
+wheat_flour_observed,237,5.38,2.49,0.81,232,22.58,226,18.36,3.77,17.94,2.16
+rice_various_observed,212,6.15,3.98,2.46,202,17.04,190,12.08,6.29,8.82,1.67
